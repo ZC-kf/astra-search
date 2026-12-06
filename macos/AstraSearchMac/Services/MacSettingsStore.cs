@@ -70,8 +70,7 @@ public sealed class MacSettingsStore
 }
 
 /// <summary>
-/// Keychain-backed secret storage on macOS. On the Windows development host
-/// only an environment variable is read, so no secret is persisted in source.
+/// Keychain-backed secret storage on macOS. On non-macOS systems only an environment variable is read, so no secret is persisted in source.
 /// </summary>
 public static class MacSecretStore
 {

@@ -52,7 +52,7 @@ $vcRuntimeNames = @(
 foreach ($name in $vcRuntimeNames) {
     $source = Join-Path $env:WINDIR "System32\$name"
     if (-not (Test-Path $source)) {
-        throw "缺少 VC++ 运行库文件：$source。请在带 VC++ 2015-2022 x64 的构建机发布，避免干净机 OCR 失败。"
+        throw "缺少 VC++ 运行库文件：$source。请在带 VC++ 2015-2022 x64 的发布环境构建，避免干净机 OCR 失败。"
     }
     Copy-Item $source (Join-Path $appDir $name) -Force
 }
