@@ -1,0 +1,54 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="AstraSearch.Mac.SettingsWindow"
+        Title="Astra Search Mac · 设置"
+        Width="560"
+        Height="500"
+        MinWidth="480"
+        CanResize="False"
+        WindowStartupLocation="CenterOwner">
+  <Grid RowDefinitions="Auto,*,Auto" Margin="24">
+    <StackPanel>
+      <TextBlock Classes="label" Text="CONNECTION / 模型连接" />
+      <TextBlock Classes="h1" Text="设置当前模型" FontSize="21" Margin="0,7,0,0" />
+      <TextBlock Classes="muted" Text="Mac 版使用独立的设置目录和 Keychain 条目，不会读写 Windows 版的设置。"
+                 TextWrapping="Wrap" Margin="0,7,0,0" />
+    </StackPanel>
+
+    <StackPanel Grid.Row="1" Margin="0,22,0,0">
+      <TextBlock Text="显示名称" Classes="muted" FontSize="11" />
+      <TextBox x:Name="ProviderNameBox" Margin="0,5,0,14" />
+
+      <TextBlock Text="Base URL" Classes="muted" FontSize="11" />
+      <TextBox x:Name="BaseUrlBox" Watermark="https://api.deepseek.com/v1" Margin="0,5,0,14" />
+
+      <TextBlock Text="模型" Classes="muted" FontSize="11" />
+      <TextBox x:Name="ModelBox" Watermark="deepseek-flash" Margin="0,5,0,14" />
+
+      <Grid ColumnDefinitions="*,Auto">
+        <TextBlock Text="API Key" Classes="muted" FontSize="11" />
+        <TextBlock x:Name="KeyStatus" Grid.Column="1" Classes="muted" FontSize="11" />
+      </Grid>
+      <TextBox x:Name="KeyBox" PasswordChar="●" Watermark="留空表示继续使用已保存的 Key" Margin="0,5,0,0" />
+      <TextBlock x:Name="ValidationText" Foreground="#F08A7A" FontSize="11" TextWrapping="Wrap" Margin="0,10,0,0" />
+      <TextBlock Classes="muted" FontSize="11" TextWrapping="Wrap" Margin="0,10,0,0"
+                 Text="Key 只写入 macOS Keychain；不会写入 settings.json、日志或安装包。云端地址只允许 HTTPS（本机回环除外）。" />
+    </StackPanel>
+
+    <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,18,0,0">
+      <Button Content="取消" Click="Cancel_Click" />
+      <Button Content="保存" Click="Save_Click" Margin="8,0,0,0" />
+    </StackPanel>
+  </Grid>
+</Window>

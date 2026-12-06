@@ -1,0 +1,144 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<Window x:Class="AstraSearch.Desktop.Experience.SelectionPanelWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Astra Search"
+        Width="430"
+        Height="530"
+        MinWidth="360"
+        MinHeight="380"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        AllowsTransparency="False"
+        Background="{DynamicResource PanelSurfaceBrush}"
+        ShowInTaskbar="False"
+        Topmost="True"
+        ShowActivated="True"
+        WindowStartupLocation="Manual"
+        KeyDown="Window_KeyDown">
+    <Border Background="{DynamicResource PanelSurfaceBrush}"
+            BorderBrush="{DynamicResource StrongStrokeBrush}"
+            BorderThickness="1">
+        <Grid Margin="18,16,18,14">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <!-- Header: a quiet accent rail gives the eye a start point. -->
+            <Grid Grid.Row="0" MouseLeftButtonDown="Header_MouseLeftButtonDown">
+                <StackPanel Orientation="Horizontal">
+                    <Border Width="3" Height="34" Background="{DynamicResource AccentBrush}" VerticalAlignment="Top" Margin="0,1,10,0" />
+                    <StackPanel>
+                        <TextBlock Text="ASTRA / 即时选区" Style="{StaticResource LabelText}" />
+                        <TextBlock Text="解答、翻译、追问" Style="{StaticResource DimText}" Margin="0,4,0,0" />
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top">
+                    <TextBlock x:Name="SourceTagText" Text="本次选区" Style="{StaticResource DimText}" Margin="0,0,8,0" VerticalAlignment="Center" MaxWidth="150" TextTrimming="CharacterEllipsis" />
+                    <Button x:Name="ModelButton" Style="{StaticResource RailButton}" Content="模型" Height="26" MinHeight="0" Padding="7,0" FontSize="11" Margin="0,0,4,0" Foreground="{DynamicResource MutedBrush}" ToolTip="当前模型与思考程度" Click="Model_Click" />
+                    <Button x:Name="CloseButton" Style="{StaticResource IconButton}" Content="×" FontSize="18" Click="Close_Click" />
+                </StackPanel>
+            </Grid>
+
+            <!-- Source metadata: one scan line, aligned left and right. -->
+            <Grid Grid.Row="1" Margin="0,12,0,0">
+                <StackPanel Orientation="Horizontal">
+                    <Ellipse Width="6" Height="6" Fill="{DynamicResource OkBrush}" VerticalAlignment="Center" Margin="0,0,7,0" />
+                    <TextBlock x:Name="SourceStateText" Text="识别完成" Style="{StaticResource DimText}" VerticalAlignment="Center" />
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                    <TextBlock x:Name="CharCountText" Text="0 字" Style="{StaticResource MonoText}" Foreground="{DynamicResource DimBrush}" />
+                </StackPanel>
+            </Grid>
+
+            <!-- Primary actions: answer and translate are peers; target language is attached to translate. -->
+            <Grid Grid.Row="2" Margin="0,14,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1.15*" />
+                    <ColumnDefinition Width="1*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Button x:Name="AskButton" Grid.Column="0" Style="{StaticResource PrimaryButton}" Content="解答" Height="38" ToolTip="有题目时解答；选区没有题目时自动联网检索并解释内容" Click="Ask_Click" />
+                <Button x:Name="TranslateButton" Grid.Column="1" Style="{StaticResource SecondaryButton}" Content="翻译" Height="38" Margin="8,0,0,0" Click="Translate_Click" />
+                <Button x:Name="TargetLanguageButton" Grid.Column="2" Style="{StaticResource RailButton}" Content="译为 简体中文" Width="120" Height="38" MinHeight="0" Margin="8,0,0,0" Padding="8,0" FontSize="12" Foreground="{DynamicResource MutedBrush}" Background="{DynamicResource InsetBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1" ToolTip="选择翻译目标语言" Click="TargetLanguage_Click" />
+            </Grid>
+
+            <!-- Secondary actions: quieter, left-aligned so the eye stays in the content column. -->
+            <Grid Grid.Row="3" Margin="0,7,0,0">
+                <StackPanel Orientation="Horizontal">
+                    <Button x:Name="SearchButton" Style="{StaticResource RailButton}" Content="联网搜索" Height="28" MinHeight="0" Padding="8,0" FontSize="12" Margin="0,0,4,0" Foreground="{DynamicResource MutedBrush}" ToolTip="让模型生成检索词，联网查找公开资料并综合解释当前选区" Click="Search_Click" />
+                    <Button x:Name="CopyButton" Style="{StaticResource RailButton}" Content="复制原文" Height="28" MinHeight="0" Padding="8,0" FontSize="12" Foreground="{DynamicResource MutedBrush}" ToolTip="没有结果时复制原文；有结果后可选择复制原文、答案或译文，并拖选部分文字" Click="Copy_Click" />
+                    <Button x:Name="FollowUpButton" Style="{StaticResource RailButton}" Content="追问" Height="28" MinHeight="0" Padding="8,0" FontSize="12" Margin="4,0,0,0" Foreground="{DynamicResource MutedBrush}" Click="FocusInput_Click" />
+                    <Button x:Name="WatchButton" Style="{StaticResource RailButton}" Content="持续监看" Height="28" MinHeight="0" Padding="8,0" FontSize="12" Margin="4,0,0,0" Foreground="{DynamicResource MutedBrush}" Click="Watch_Click" />
+                </StackPanel>
+                <TextBlock Text="回车发送" Style="{StaticResource DimText}" FontSize="10" HorizontalAlignment="Right" VerticalAlignment="Center" />
+            </Grid>
+
+            <!-- Result heading makes the large content area feel intentional. -->
+            <Grid Grid.Row="4" Margin="0,16,0,8">
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="RESULTS" Style="{StaticResource LabelText}" />
+                    <TextBlock x:Name="ResultHintText" Text="等待解答" Style="{StaticResource DimText}" Margin="10,0,0,0" VerticalAlignment="Center" />
+                </StackPanel>
+                <TextBlock x:Name="ResultCountText" Style="{StaticResource MonoText}" Foreground="{DynamicResource DimBrush}" HorizontalAlignment="Right" VerticalAlignment="Center" />
+            </Grid>
+
+            <Border Grid.Row="5" Background="{DynamicResource InsetBrush}"
+                    BorderBrush="{DynamicResource StrokeBrush}"
+                    BorderThickness="1" Padding="12" ClipToBounds="True">
+                <Grid>
+                    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                        <StackPanel x:Name="ResultsPanel" />
+                    </ScrollViewer>
+                    <ScrollViewer x:Name="EmptyScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Margin="18">
+                        <StackPanel x:Name="EmptyState" VerticalAlignment="Center" HorizontalAlignment="Center">
+                            <TextBlock Text="✦" FontSize="20" Foreground="{DynamicResource AccentBrush}" HorizontalAlignment="Center" />
+                            <TextBlock x:Name="EmptyTitle" Text="等待结果" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Center" Margin="0,8,0,0" />
+                            <TextBlock x:Name="EmptyHint" Text="点“解答”或“翻译”，结果会留在选区对应位置。" Style="{StaticResource DimText}" TextAlignment="Center" TextWrapping="Wrap" Margin="0,5,0,0" MaxWidth="280" />
+                        </StackPanel>
+                    </ScrollViewer>
+                </Grid>
+            </Border>
+
+            <Grid Grid.Row="6" Margin="0,12,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Grid Grid.Column="0">
+                    <TextBox x:Name="FollowUpBox" Style="{StaticResource AstraTextBox}" Height="38" Padding="10,0" VerticalContentAlignment="Center" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" TextChanged="FollowUpBox_TextChanged" PreviewKeyDown="FollowUpBox_KeyDown" />
+                    <TextBlock x:Name="FollowUpPlaceholder" Text="继续追问…" Style="{StaticResource DimText}" IsHitTestVisible="False" VerticalAlignment="Center" Margin="11,0,0,0" />
+                </Grid>
+                <Button x:Name="SendButton" Grid.Column="1" Style="{StaticResource SecondaryButton}" Content="发送" Margin="8,0,0,0" Height="38" Click="Send_Click" />
+            </Grid>
+
+            <Grid Grid.Row="7" Margin="0,8,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <TextBlock x:Name="StatusText" Grid.Column="0" Style="{StaticResource DimText}" TextTrimming="CharacterEllipsis" VerticalAlignment="Center" Margin="0,0,10,0" />
+                <TextBlock x:Name="UsageText" Grid.Column="1" Style="{StaticResource MonoText}" FontSize="10" Foreground="{DynamicResource DimBrush}" VerticalAlignment="Center" Margin="0,0,12,0" TextTrimming="CharacterEllipsis" MaxWidth="118" />
+                <TextBlock Grid.Column="2" Text="Esc 关闭" Style="{StaticResource DimText}" VerticalAlignment="Center" />
+            </Grid>
+        </Grid>
+    </Border>
+</Window>

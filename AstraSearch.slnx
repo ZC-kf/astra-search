@@ -1,0 +1,24 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AstraSearch.Core/AstraSearch.Core.csproj" />
+    <Project Path="src/AstraSearch.Desktop/AstraSearch.Desktop.csproj" />
+    <Project Path="src/AstraSearch.Mcp/AstraSearch.Mcp.csproj" />
+    <Project Path="src/AstraSearch.Providers/AstraSearch.Providers.csproj" />
+    <Project Path="src/AstraSearch.Windows/AstraSearch.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AstraSearch.Core.Tests/AstraSearch.Core.Tests.csproj" />
+    <Project Path="tests/AstraSearch.Providers.Tests/AstraSearch.Providers.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,93 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="AstraSearch.Mac.MainWindow"
+        Title="Astra Search Mac"
+        Width="980"
+        Height="700"
+        MinWidth="720"
+        MinHeight="520"
+        WindowStartupLocation="CenterScreen">
+  <Grid RowDefinitions="Auto,*,Auto" Margin="24">
+    <Grid ColumnDefinitions="*,Auto">
+      <StackPanel>
+        <TextBlock Classes="label" Text="ASTRA SEARCH / MAC" />
+        <TextBlock Classes="h1" Text="把屏幕，读成答案。" Margin="0,7,0,0" />
+        <TextBlock Classes="muted"
+                   Text="选中文字后按 ⌥⌘A 读取；也可以直接框选屏幕，交给当前模型解释。"
+                   Margin="0,7,0,0" />
+      </StackPanel>
+      <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+        <Button Content="设置" Click="Settings_Click" />
+        <Button x:Name="HotkeyButton" Content="启用 ⌥⌘A" Click="Hotkey_Click" Margin="8,0,0,0" />
+      </StackPanel>
+    </Grid>
+
+    <Grid Grid.Row="1" ColumnDefinitions="3*,2*" Margin="0,22,0,0">
+      <Border Classes="card" Margin="0,0,12,0">
+        <DockPanel LastChildFill="True">
+          <StackPanel DockPanel.Dock="Top">
+            <Grid ColumnDefinitions="*,Auto">
+              <TextBlock Classes="label" Text="选区 / SELECTION" />
+              <TextBlock x:Name="SelectionMeta" Grid.Column="1" Classes="muted" FontSize="11" />
+            </Grid>
+            <StackPanel Orientation="Horizontal" Margin="0,11,0,9">
+              <Button Content="读取选中文字" Click="ReadSelection_Click" />
+              <Button Content="框选屏幕" Click="CaptureScreen_Click" Margin="8,0,0,0" />
+              <Button Content="粘贴" Click="Paste_Click" Margin="8,0,0,0" />
+              <Button Content="清空" Click="Clear_Click" Margin="8,0,0,0" />
+            </StackPanel>
+          </StackPanel>
+          <TextBox x:Name="SelectionBox"
+                   AcceptsReturn="True"
+                   TextWrapping="Wrap"
+                   Watermark="选中的文字会出现在这里，也可以直接粘贴。"
+                   VerticalContentAlignment="Top"
+                   FontSize="14"
+                   Padding="12"
+                   BorderThickness="1" />
+        </DockPanel>
+      </Border>
+
+      <Border Grid.Column="1" Classes="card">
+        <DockPanel LastChildFill="True">
+          <StackPanel DockPanel.Dock="Top">
+            <Grid ColumnDefinitions="*,Auto">
+              <TextBlock Classes="label" Text="结果 / ANSWER" />
+              <TextBlock x:Name="AnswerMeta" Grid.Column="1" Classes="muted" FontSize="11" />
+            </Grid>
+            <StackPanel Orientation="Horizontal" Margin="0,11,0,9">
+              <Button x:Name="AskButton" Content="解答" Click="Ask_Click" />
+              <Button x:Name="SearchButton" Content="联网解释" Click="Search_Click" Margin="8,0,0,0" />
+              <Button x:Name="StopButton" Content="停止" Click="Stop_Click" Margin="8,0,0,0" IsEnabled="False" />
+            </StackPanel>
+          </StackPanel>
+          <TextBlock x:Name="StatusText" DockPanel.Dock="Bottom" Classes="muted" FontSize="11" Margin="0,10,0,0" TextWrapping="Wrap" />
+          <ScrollViewer Margin="0,4,0,0">
+            <SelectableTextBlock x:Name="AnswerText"
+                                 TextWrapping="Wrap"
+                                 FontSize="13"
+                                 LineHeight="21"
+                                 Foreground="#DCE2EA" />
+          </ScrollViewer>
+        </DockPanel>
+      </Border>
+    </Grid>
+
+    <Grid Grid.Row="2" ColumnDefinitions="*,Auto" Margin="0,14,0,0">
+      <TextBlock x:Name="FooterText" Classes="muted" FontSize="11"
+                 Text="macOS 初版 · 选区读取、屏幕框选、云端解答与联网解释" />
+      <TextBlock Grid.Column="1" Classes="muted" FontSize="11" Text="1.0.0 · macOS" />
+    </Grid>
+  </Grid>
+</Window>

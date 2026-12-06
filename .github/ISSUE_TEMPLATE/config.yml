@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞私密报告
+    url: https://github.com/ZC-kf/astra-search/security/advisories/new
+    about: 请勿公开提交可被利用的安全问题、密钥或敏感屏幕内容。
+  - name: 下载最新版本
+    url: https://github.com/ZC-kf/astra-search/releases/latest
+    about: 请先从最新 Release 下载并核对 SHA-256。

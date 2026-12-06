@@ -1,0 +1,370 @@
+central processing unit	中央处理器
+graphics processing unit	图形处理器
+random access memory	随机存取存储器
+read-only memory	只读存储器
+solid-state drive	固态硬盘
+hard disk drive	硬盘驱动器
+motherboard	主板
+power supply unit	电源供应器
+heat sink	散热器
+liquid cooling	水冷
+overclocking	超频
+firmware	固件
+device driver	设备驱动程序
+operating system	操作系统
+kernel	内核
+user space	用户空间
+file system	文件系统
+partition	分区
+boot loader	引导加载程序
+virtual machine	虚拟机
+container	容器
+hypervisor	虚拟机监控程序
+command line interface	命令行界面
+graphical user interface	图形用户界面
+integrated development environment	集成开发环境
+source code	源代码
+object code	目标代码
+compiler	编译器
+interpreter	解释器
+linker	链接器
+debugger	调试器
+runtime environment	运行时环境
+software development life cycle	软件开发生命周期
+version control	版本控制
+repository	代码仓库
+branch	分支
+commit	提交
+merge	合并
+merge conflict	合并冲突
+pull request	拉取请求
+code review	代码审查
+continuous integration	持续集成
+continuous delivery	持续交付
+continuous deployment	持续部署
+unit test	单元测试
+integration test	集成测试
+end-to-end test	端到端测试
+regression test	回归测试
+test coverage	测试覆盖率
+static analysis	静态分析
+dynamic analysis	动态分析
+code smell	代码异味
+technical debt	技术债务
+refactoring	重构
+design pattern	设计模式
+architecture	架构
+microservice	微服务
+monolithic application	单体应用
+service-oriented architecture	面向服务架构
+event-driven architecture	事件驱动架构
+message queue	消息队列
+load balancer	负载均衡器
+reverse proxy	反向代理
+API gateway	API 网关
+rate limiting	限流
+circuit breaker	熔断器
+service discovery	服务发现
+distributed system	分布式系统
+consistency	一致性
+availability	可用性
+partition tolerance	分区容错性
+fault tolerance	容错
+scalability	可扩展性
+horizontal scaling	水平扩展
+vertical scaling	垂直扩展
+high availability	高可用
+disaster recovery	灾难恢复
+backup	备份
+restore	恢复
+snapshot	快照
+replication	复制
+sharding	分片
+distributed database	分布式数据库
+relational database	关系型数据库
+NoSQL database	非关系型数据库
+key-value store	键值存储
+document database	文档数据库
+graph database	图数据库
+time-series database	时序数据库
+query language	查询语言
+structured query language	结构化查询语言
+schema	模式
+primary key	主键
+foreign key	外键
+index	索引
+transaction	事务
+rollback	回滚
+deadlock	死锁
+isolation level	隔离级别
+stored procedure	存储过程
+data warehouse	数据仓库
+data lake	数据湖
+data pipeline	数据管道
+extract transform load	抽取转换加载
+batch processing	批处理
+stream processing	流处理
+real-time processing	实时处理
+distributed computing	分布式计算
+parallel computing	并行计算
+concurrency	并发
+thread	线程
+process	进程
+mutex	互斥锁
+semaphore	信号量
+race condition	竞态条件
+memory leak	内存泄漏
+garbage collection	垃圾回收
+stack overflow	栈溢出
+buffer overflow	缓冲区溢出
+pointer	指针
+reference	引用
+heap	堆
+stack	栈
+binary tree	二叉树
+hash table	哈希表
+linked list	链表
+array	数组
+queue	队列
+graph	图
+sorting algorithm	排序算法
+search algorithm	搜索算法
+time complexity	时间复杂度
+space complexity	空间复杂度
+big O notation	大 O 表示法
+recursion	递归
+iteration	迭代
+dynamic programming	动态规划
+greedy algorithm	贪心算法
+divide and conquer	分治
+machine learning	机器学习
+deep learning	深度学习
+neural network	神经网络
+large language model	大语言模型
+natural language processing	自然语言处理
+computer vision	计算机视觉
+reinforcement learning	强化学习
+supervised learning	监督学习
+unsupervised learning	无监督学习
+semi-supervised learning	半监督学习
+training data	训练数据
+validation data	验证数据
+test data	测试数据
+feature engineering	特征工程
+model training	模型训练
+model evaluation	模型评估
+model deployment	模型部署
+inference	推理
+fine-tuning	微调
+embedding	嵌入
+attention mechanism	注意力机制
+transformer	Transformer 模型
+token	词元
+prompt	提示词
+context window	上下文窗口
+hallucination	幻觉
+retrieval-augmented generation	检索增强生成
+vector database	向量数据库
+similarity search	相似度搜索
+knowledge graph	知识图谱
+data annotation	数据标注
+data cleaning	数据清洗
+data normalization	数据归一化
+data augmentation	数据增强
+overfitting	过拟合
+underfitting	欠拟合
+gradient descent	梯度下降
+backpropagation	反向传播
+loss function	损失函数
+hyperparameter	超参数
+batch size	批大小
+learning rate	学习率
+epoch	训练轮次
+checkpoint	检查点
+quantization	量化
+pruning	剪枝
+distillation	蒸馏
+software as a service	软件即服务
+platform as a service	平台即服务
+infrastructure as a service	基础设施即服务
+cloud computing	云计算
+edge computing	边缘计算
+serverless computing	无服务器计算
+container orchestration	容器编排
+infrastructure as code	基础设施即代码
+configuration management	配置管理
+observability	可观测性
+monitoring	监控
+logging	日志记录
+tracing	链路追踪
+metrics	指标
+alerting	告警
+incident response	事件响应
+root cause analysis	根因分析
+on-call	值班
+service level agreement	服务等级协议
+service level objective	服务等级目标
+mean time to recovery	平均恢复时间
+deployment pipeline	部署流水线
+blue-green deployment	蓝绿部署
+canary release	金丝雀发布
+feature flag	功能开关
+rollback strategy	回滚策略
+access control	访问控制
+authentication	身份认证
+authorization	授权
+single sign-on	单点登录
+multi-factor authentication	多因素认证
+encryption	加密
+decryption	解密
+hash function	哈希函数
+digital signature	数字签名
+public key infrastructure	公钥基础设施
+vulnerability	漏洞
+exploit	漏洞利用
+malware	恶意软件
+ransomware	勒索软件
+phishing	网络钓鱼
+denial of service	拒绝服务
+SQL injection	SQL 注入
+cross-site scripting	跨站脚本
+zero-day vulnerability	零日漏洞
+penetration testing	渗透测试
+security audit	安全审计
+least privilege	最小权限
+defense in depth	纵深防御
+threat model	威胁模型
+security policy	安全策略
+data breach	数据泄露
+forensics	取证
+incident	安全事件
+patch management	补丁管理
+secure coding	安全编码
+input validation	输入验证
+output encoding	输出编码
+session management	会话管理
+cookie	Cookie
+token-based authentication	基于令牌的认证
+OAuth	OAuth 授权
+OpenID Connect	OpenID Connect
+API key	API 密钥
+secret rotation	密钥轮换
+hardware security module	硬件安全模块
+trusted platform module	可信平台模块
+endpoint detection and response	端点检测与响应
+security information and event management	安全信息与事件管理
+intrusion detection system	入侵检测系统
+intrusion prevention system	入侵防御系统
+web application firewall	Web 应用防火墙
+content delivery network	内容分发网络
+domain name system	域名系统
+dynamic host configuration protocol	动态主机配置协议
+virtual private network	虚拟专用网络
+software-defined networking	软件定义网络
+network function virtualization	网络功能虚拟化
+quality of service	服务质量
+quality of experience	体验质量
+user experience	用户体验
+user interface	用户界面
+responsive design	响应式设计
+accessibility	无障碍访问
+internationalization	国际化
+localization	本地化
+dark mode	深色模式
+design system	设计系统
+component library	组件库
+wireframe	线框图
+prototype	原型
+usability testing	可用性测试
+A/B testing	A/B 测试
+conversion rate	转化率
+retention rate	留存率
+churn rate	流失率
+key performance indicator	关键绩效指标
+return on investment	投资回报率
+minimum viable product	最小可行产品
+product market fit	产品市场契合
+roadmap	路线图
+backlog	待办列表
+sprint	迭代周期
+agile development	敏捷开发
+scrum	Scrum
+kanban	看板
+retrospective	回顾会议
+stakeholder	利益相关者
+requirement	需求
+acceptance criteria	验收标准
+user story	用户故事
+bug report	缺陷报告
+issue tracker	问题跟踪系统
+milestone	里程碑
+deliverable	交付物
+scope creep	范围蔓延
+risk management	风险管理
+quality assurance	质量保证
+coroutine	协程
+bytecode	字节码
+binary	二进制
+executable	可执行文件
+library	库
+framework	框架
+API	应用程序接口
+SDK	软件开发工具包
+IDE	集成开发环境
+deployment	部署
+monolith	单体架构
+cache	缓存
+database	数据库
+query	查询
+migration	迁移
+latency	延迟
+throughput	吞吐量
+bandwidth	带宽
+parallelism	并行
+asynchronous	异步
+synchronous	同步
+serialization	序列化
+deserialization	反序列化
+encoding	编码
+access token	访问令牌
+session	会话
+cache hit	缓存命中
+cache miss	缓存未命中
+hash	哈希
+checksum	校验和
+algorithm	算法
+data structure	数据结构
+big data	大数据
+agent	智能体
+automation	自动化
+script	脚本
+debug	调试
+breakpoint	断点
+stack trace	堆栈跟踪
+exception	异常
+bug	缺陷
+patch	补丁
+release	发布
+open source	开源
+license	许可证
+documentation	文档
+compiler optimization	编译器优化
+runtime	运行时
+virtual memory	虚拟内存
+paging	分页
+garbage collector	垃圾收集器
+thread pool	线程池
+callback	回调
+promise	承诺对象
+event loop	事件循环
+dependency injection	依赖注入
+object-oriented	面向对象
+functional programming	函数式编程
+domain-driven design	领域驱动设计
+microservice architecture	微服务架构
+service mesh	服务网格
+orchestration	编排
+container image	容器镜像
+Kubernetes	Kubernetes
+serverless	无服务器
+consensus algorithm	共识算法

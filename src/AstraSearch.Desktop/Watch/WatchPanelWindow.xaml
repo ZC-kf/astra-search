@@ -1,0 +1,210 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<Window x:Class="AstraSearch.Desktop.Watch.WatchPanelWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Astra 监看"
+        Width="500"
+        Height="880"
+        MinWidth="400"
+        MinHeight="620"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        AllowsTransparency="False"
+        Background="{DynamicResource PanelSurfaceBrush}"
+        ShowInTaskbar="False"
+        Topmost="True"
+        ShowActivated="False"
+        WindowStartupLocation="Manual">
+    <Window.Resources>
+        <Style x:Key="PanelOutlineButton" TargetType="{x:Type Button}" BasedOn="{StaticResource QuietButton}">
+            <Setter Property="BorderBrush" Value="{DynamicResource StrokeBrush}" />
+            <Setter Property="BorderThickness" Value="1" />
+        </Style>
+    </Window.Resources>
+    <Border Background="{DynamicResource PanelSurfaceBrush}"
+            BorderBrush="{DynamicResource StrongStrokeBrush}"
+            BorderThickness="1">
+        <Grid Margin="16,14,16,14">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0" MouseLeftButtonDown="Header_MouseLeftButtonDown">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Border Grid.Column="0" Width="3" Height="34" Background="{DynamicResource AccentBrush}" Margin="0,1,10,0" />
+                <StackPanel Grid.Column="1">
+                    <TextBlock Text="WATCH / 监看" Style="{StaticResource LabelText}" />
+                    <TextBlock x:Name="TaskNameText" Text="监看任务" FontSize="15" FontWeight="SemiBold"
+                               Margin="0,3,0,0" TextTrimming="CharacterEllipsis" />
+                </StackPanel>
+                <Button Grid.Column="2" Style="{StaticResource IconButton}" Content="×" FontSize="18"
+                        HorizontalAlignment="Right" VerticalAlignment="Top" Click="Close_Click" />
+            </Grid>
+
+            <Grid Grid.Row="1" Margin="0,12,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Ellipse x:Name="StatusDot" Grid.Column="0" Width="6" Height="6" Fill="{DynamicResource OkBrush}"
+                         VerticalAlignment="Top" Margin="0,7,8,0" />
+                <StackPanel Grid.Column="1">
+                    <TextBlock x:Name="StatusText" Text="监看中" Style="{StaticResource DimText}"
+                               TextWrapping="Wrap" />
+                    <TextBlock x:Name="MetaText" Text="智能 · 跟随窗口" Style="{StaticResource MonoText}"
+                               Foreground="{DynamicResource DimBrush}" TextWrapping="Wrap" Margin="0,5,0,0" />
+                    <TextBlock x:Name="StatsText" Text="运行 00:00:00 · 0 轮 · 0 tokens"
+                               Style="{StaticResource MonoText}" Foreground="{DynamicResource DimBrush}"
+                               TextWrapping="Wrap" Margin="0,4,0,0" />
+                    <ProgressBar x:Name="ContextBar" Height="3" Minimum="0" Maximum="100" Value="0"
+                                 Foreground="{DynamicResource AccentBrush}" Background="{DynamicResource InsetBrush}"
+                                 BorderThickness="0" Margin="0,6,0,0" />
+                    <TextBlock x:Name="ContextText" Text="上下文 0 / 12,000 tokens"
+                               Style="{StaticResource DimText}" FontSize="10" TextWrapping="Wrap" Margin="0,3,0,0" />
+                    <TextBlock x:Name="SkillsText" Text="技能：未启用"
+                               Style="{StaticResource MonoText}" Foreground="{DynamicResource DimBrush}"
+                               TextWrapping="Wrap" Margin="0,4,0,0" />
+                    <Grid Margin="0,6,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock x:Name="ModelText" Text="模型：跟随当前模型"
+                                   Style="{StaticResource DimText}" TextTrimming="CharacterEllipsis"
+                                   VerticalAlignment="Center" />
+                        <Button x:Name="ModelButton" Grid.Column="1" Style="{StaticResource PanelOutlineButton}"
+                                Content="模型与思考" Height="26" MinHeight="0" Padding="8,0" FontSize="11"
+                                Margin="8,0,0,0" Click="Model_Click" />
+                    </Grid>
+                </StackPanel>
+            </Grid>
+
+            <Border x:Name="ActivityCard" Grid.Row="2" Background="{DynamicResource InsetBrush}"
+                    BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1"
+                    Padding="10,8" Margin="0,10,0,0">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <Border x:Name="ActivityBar" Grid.Column="0" Width="3" Background="{DynamicResource AccentBrush}"
+                            Margin="0,1,10,1" CornerRadius="1" />
+                    <StackPanel Grid.Column="1">
+                        <Grid>
+                            <TextBlock x:Name="ActivityText" Text="正在观察来源窗口" FontSize="13" FontWeight="SemiBold"
+                                       Foreground="{DynamicResource AccentBrush}" TextTrimming="CharacterEllipsis" />
+                            <TextBlock Text="LIVE" Style="{StaticResource LabelText}" HorizontalAlignment="Right"
+                                       VerticalAlignment="Center" Foreground="{DynamicResource DimBrush}" />
+                        </Grid>
+                        <TextBlock x:Name="ActivityDetailText" Text="等待稳定变化"
+                                   Style="{StaticResource DimText}" FontSize="10" TextWrapping="Wrap" Margin="0,3,0,0" />
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <Grid Grid.Row="3" Margin="0,15,0,7">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0" Orientation="Horizontal">
+                    <TextBlock Text="ACTIVITY / 动态" Style="{StaticResource LabelText}" />
+                    <TextBlock x:Name="TimelineHintText" Text="最新在上 · 重点动态" Style="{StaticResource DimText}" Margin="9,0,0,0" VerticalAlignment="Center" />
+                </StackPanel>
+                <TextBlock x:Name="EventCountText" Grid.Column="1" Style="{StaticResource MonoText}"
+                           Foreground="{DynamicResource DimBrush}" HorizontalAlignment="Right" VerticalAlignment="Center" />
+            </Grid>
+
+            <Border Grid.Row="4" Background="{DynamicResource InsetBrush}" BorderBrush="{DynamicResource StrokeBrush}"
+                    BorderThickness="1" Padding="9" ClipToBounds="True">
+                <Grid>
+                    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                        <StackPanel x:Name="TimelinePanel" />
+                    </ScrollViewer>
+                    <StackPanel x:Name="EmptyTimeline" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="18">
+                        <TextBlock Text="◌" FontSize="20" Foreground="{DynamicResource AccentBrush}" HorizontalAlignment="Center" />
+                        <TextBlock Text="等待第一次变化" FontSize="13" FontWeight="SemiBold" HorizontalAlignment="Center" Margin="0,7,0,0" />
+                        <TextBlock Text="保持来源窗口可见即可；切到前台时自动转后台继续，不抢占你的鼠标和键盘。"
+                                   Style="{StaticResource DimText}" TextAlignment="Center" TextWrapping="Wrap" Margin="0,4,0,0" MaxWidth="330" />
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <Border Grid.Row="5" Background="{DynamicResource InsetBrush}" BorderBrush="{DynamicResource StrokeBrush}"
+                    BorderThickness="1" Padding="10" Margin="0,10,0,0">
+                <StackPanel>
+                    <Grid>
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="LIVE AGENT" Style="{StaticResource LabelText}" />
+                            <TextBlock Text="直接对话或下达操作" Style="{StaticResource DimText}" Margin="8,0,0,0" VerticalAlignment="Center" />
+                        </StackPanel>
+                        <TextBlock x:Name="ChatHintText" Text="需要先开启监看" Style="{StaticResource DimText}" FontSize="10" HorizontalAlignment="Right" VerticalAlignment="Center" />
+                    </Grid>
+                    <ScrollViewer x:Name="ChatScroll" MaxHeight="118" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Margin="0,7,0,0">
+                        <StackPanel x:Name="ChatMessagesPanel" />
+                    </ScrollViewer>
+                    <Grid Margin="0,7,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox x:Name="ChatInput" Style="{StaticResource AstraTextBox}" Height="42" MinHeight="42"
+                                 FontSize="12" TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"
+                                 PreviewKeyDown="ChatInput_KeyDown" ToolTip="Enter 发送，Shift+Enter 换行；可让 Agent 查看当前区域、解释内容或执行有限操作" />
+                        <Button x:Name="ChatSendButton" Grid.Column="1" Style="{StaticResource PrimaryButton}" Content="发送"
+                                Width="58" Height="42" MinHeight="0" Margin="7,0,0,0" VerticalAlignment="Top" Click="ChatSend_Click" />
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <Border Grid.Row="6" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,1,0,0"
+                    Margin="0,12,0,0" Padding="0,12,0,0">
+                <StackPanel>
+                    <UniformGrid Columns="4" Rows="1">
+                        <Button x:Name="ScreenshotButton" Style="{StaticResource PanelOutlineButton}" Content="截图" Height="34"
+                                Margin="3,0" HorizontalContentAlignment="Center"
+                                ToolTip="截取当前监看区域，隐藏 Astra 自身窗口，得到干净截图" Click="Screenshot_Click" />
+                        <Button x:Name="LongShotButton" Style="{StaticResource PanelOutlineButton}" Content="长图" Height="34"
+                                Margin="3,0" HorizontalContentAlignment="Center"
+                                ToolTip="聚焦来源窗口，自动滚动并拼接当前监看区域" Click="LongShot_Click" />
+                        <Button x:Name="RecordButton" Style="{StaticResource PanelOutlineButton}" Content="录屏" Height="34"
+                                Margin="3,0" HorizontalContentAlignment="Center"
+                                ToolTip="开始或停止录制当前监看区域；录屏不会中断 Agent 操作" Click="Record_Click" />
+                        <Button x:Name="StopButton" Style="{StaticResource DangerButton}" Content="停止" Height="34"
+                                Margin="3,0" HorizontalContentAlignment="Center"
+                                ToolTip="停止本次监看任务" Click="Stop_Click" />
+                    </UniformGrid>
+                    <UniformGrid Columns="3" Rows="1" Margin="0,7,0,0">
+                        <Button x:Name="PauseButton" Style="{StaticResource SecondaryButton}" Content="暂停" Height="34"
+                                Margin="3,0" HorizontalContentAlignment="Center" Click="Pause_Click" />
+                        <Button x:Name="AnalyzeButton" Style="{StaticResource PanelOutlineButton}" Content="处理最后" Height="34"
+                                Margin="3,0" HorizontalContentAlignment="Center"
+                                ToolTip="处理时间线中最后一条待处理事件" Click="Analyze_Click" />
+                        <Button x:Name="EditButton" Style="{StaticResource PanelOutlineButton}" Content="任务设置" Height="34"
+                                Margin="3,0" HorizontalContentAlignment="Center" Click="Edit_Click" />
+                    </UniformGrid>
+                </StackPanel>
+            </Border>
+        </Grid>
+    </Border>
+</Window>

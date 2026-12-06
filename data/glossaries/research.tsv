@@ -1,0 +1,329 @@
+research question	研究问题
+hypothesis	假设
+null hypothesis	零假设
+alternative hypothesis	备择假设
+research design	研究设计
+experimental design	实验设计
+quasi-experiment	准实验
+randomized controlled trial	随机对照试验
+control group	对照组
+treatment group	实验组
+sample	样本
+sampling	抽样
+random sampling	随机抽样
+stratified sampling	分层抽样
+cluster sampling	整群抽样
+convenience sampling	便利抽样
+sample size	样本量
+population	总体
+variable	变量
+independent variable	自变量
+dependent variable	因变量
+confounding variable	混杂变量
+control variable	控制变量
+operational definition	操作定义
+measurement	测量
+validity	效度
+reliability	信度
+internal validity	内部效度
+external validity	外部效度
+construct validity	构念效度
+content validity	内容效度
+face validity	表面效度
+test-retest reliability	重测信度
+inter-rater reliability	评分者间信度
+bias	偏差
+selection bias	选择偏差
+measurement bias	测量偏差
+publication bias	发表偏差
+recall bias	回忆偏差
+observer bias	观察者偏差
+sampling error	抽样误差
+margin of error	误差范围
+confidence interval	置信区间
+confidence level	置信水平
+significance level	显著性水平
+p-value	p 值
+statistical significance	统计显著性
+practical significance	实际显著性
+effect size	效应量
+statistical power	统计功效
+type I error	第一类错误
+type II error	第二类错误
+descriptive statistics	描述统计
+inferential statistics	推断统计
+mean	均值
+median	中位数
+mode	众数
+standard deviation	标准差
+variance	方差
+range	极差
+quartile	四分位数
+percentile	百分位数
+frequency distribution	频数分布
+normal distribution	正态分布
+skewness	偏度
+kurtosis	峰度
+outlier	异常值
+correlation	相关性
+correlation coefficient	相关系数
+causation	因果关系
+regression analysis	回归分析
+linear regression	线性回归
+logistic regression	逻辑回归
+multiple regression	多元回归
+multivariate analysis	多变量分析
+analysis of variance	方差分析
+analysis of covariance	协方差分析
+t-test	t 检验
+chi-square test	卡方检验
+nonparametric test	非参数检验
+Mann-Whitney U test	曼-惠特尼 U 检验
+Wilcoxon signed-rank test	威尔科克森符号秩检验
+Kruskal-Wallis test	克鲁斯卡尔-沃利斯检验
+factor analysis	因子分析
+principal component analysis	主成分分析
+cluster analysis	聚类分析
+structural equation modeling	结构方程模型
+survival analysis	生存分析
+meta-analysis	元分析
+systematic review	系统综述
+scoping review	范围综述
+narrative review	叙述性综述
+literature search	文献检索
+search strategy	检索策略
+inclusion criteria	纳入标准
+exclusion criteria	排除标准
+screening	筛选
+full-text review	全文审查
+data extraction	数据提取
+quality appraisal	质量评价
+risk of bias assessment	偏倚风险评估
+evidence synthesis	证据综合
+heterogeneity	异质性
+forest plot	森林图
+funnel plot	漏斗图
+publication bias assessment	发表偏倚评估
+preregistration	预注册
+registered report	注册报告
+replication study	重复研究
+reproducibility	可重复性
+open data	开放数据
+open code	开放代码
+data management plan	数据管理计划
+data curation	数据整理
+data provenance	数据来源
+metadata	元数据
+data dictionary	数据字典
+codebook	编码手册
+survey instrument	调查工具
+questionnaire design	问卷设计
+Likert scale	李克特量表
+open-ended question	开放式问题
+closed-ended question	封闭式问题
+pilot study	预研究
+focus group	焦点小组
+in-depth interview	深度访谈
+semi-structured interview	半结构化访谈
+structured interview	结构化访谈
+ethnography	民族志
+case study	案例研究
+grounded theory	扎根理论
+action research	行动研究
+participatory research	参与式研究
+mixed methods	混合方法
+qualitative analysis	定性分析
+quantitative analysis	定量分析
+thematic analysis	主题分析
+content analysis	内容分析
+discourse analysis	话语分析
+narrative analysis	叙事分析
+coding	编码
+code	代码
+category	类别
+theme	主题
+saturation	饱和
+triangulation	三角验证
+member checking	成员核验
+reflexivity	反身性
+positionality	立场性
+informed consent	知情同意
+ethics review	伦理审查
+institutional review board	机构审查委员会
+anonymity	匿名
+confidentiality	保密
+data privacy	数据隐私
+human subjects	人类受试者
+animal ethics	动物伦理
+intellectual property	知识产权
+authorship	作者身份
+contributorship	贡献者身份
+conflict of interest	利益冲突
+funding	资助
+grant	科研基金
+principal investigator	首席研究员
+co-investigator	共同研究员
+research assistant	研究助理
+laboratory	实验室
+fieldwork	田野调查
+dataset	数据集
+benchmark dataset	基准数据集
+baseline	基线
+ablation study	消融研究
+control experiment	对照实验
+pilot experiment	预实验
+parameter	参数
+hyperparameter	超参数
+training set	训练集
+validation set	验证集
+test set	测试集
+cross-validation	交叉验证
+holdout method	留出法
+bootstrapping	自助法
+performance metric	性能指标
+accuracy	准确率
+precision	精确率
+recall	召回率
+F1 score	F1 分数
+ROC curve	ROC 曲线
+AUC	AUC
+confusion matrix	混淆矩阵
+ground truth	真实标签
+annotation	标注
+inter-annotator agreement	标注者间一致性
+Cohen's kappa	Cohen's kappa
+baseline model	基线模型
+state of the art	最先进水平
+reproducible pipeline	可复现流程
+computational reproducibility	计算可复现性
+source code availability	源代码可用性
+supplementary material	补充材料
+figure	图
+table	表
+equation	公式
+notation	符号
+variable definition	变量定义
+assumption	假设条件
+limitation	局限性
+threat to validity	效度威胁
+future research	未来研究
+implication	启示
+contribution	贡献
+novelty	新颖性
+gap in the literature	文献空白
+research agenda	研究议程
+theoretical framework	理论框架
+conceptual framework	概念框架
+operationalization	操作化
+construct	构念
+model specification	模型设定
+identification strategy	识别策略
+endogeneity	内生性
+instrumental variable	工具变量
+difference-in-differences	双重差分
+regression discontinuity	断点回归
+propensity score matching	倾向得分匹配
+panel data	面板数据
+time series	时间序列
+cross-sectional data	横截面数据
+longitudinal data	纵向数据
+missing data	缺失数据
+imputation	插补
+winsorization	缩尾处理
+robustness check	稳健性检验
+sensitivity analysis	敏感性分析
+placebo test	安慰剂检验
+heteroskedasticity	异方差
+multicollinearity	多重共线性
+autocorrelation	自相关
+fixed effects	固定效应
+random effects	随机效应
+clustered standard errors	聚类标准误
+point estimate	点估计
+standard error	标准误
+odds ratio	优势比
+hazard ratio	风险比
+relative risk	相对风险
+absolute risk	绝对风险
+number needed to treat	需治疗人数
+intention-to-treat	意向性治疗
+per-protocol	符合方案
+missing at random	随机缺失
+missing completely at random	完全随机缺失
+selection model	选择模型
+measurement model	测量模型
+latent variable	潜变量
+observed variable	观测变量
+indicator	指标
+reliability coefficient	信度系数
+Cronbach's alpha	Cronbach's alpha
+factor loading	因子载荷
+eigenvalue	特征值
+goodness of fit	拟合优度
+model fit	模型拟合
+Akaike information criterion	赤池信息量准则
+Bayesian information criterion	贝叶斯信息量准则
+likelihood ratio test	似然比检验
+Bayesian inference	贝叶斯推断
+prior distribution	先验分布
+posterior distribution	后验分布
+Markov chain Monte Carlo	马尔可夫链蒙特卡洛
+bootstrap confidence interval	自助置信区间
+permutation test	置换检验
+multiple comparisons	多重比较
+Bonferroni correction	Bonferroni 校正
+false discovery rate	错误发现率
+family-wise error rate	族系错误率
+preregistered hypothesis	预注册假设
+exploratory analysis	探索性分析
+confirmatory analysis	验证性分析
+experimental group	实验组
+qualitative research	定性研究
+quantitative research	定量研究
+survey	调查
+questionnaire	问卷
+interview	访谈
+longitudinal study	纵向研究
+cross-sectional study	横断面研究
+experiment	实验
+observation	观察
+field study	实地研究
+literature review	文献综述
+research gap	研究空白
+data collection	数据收集
+data analysis	数据分析
+replicability	可复制性
+open science	开放科学
+preprint	预印本
+peer review	同行评审
+citation	引用
+reference	参考文献
+bibliography	参考书目
+DOI	数字对象标识符
+ORCID	开放研究者与贡献者身份标识
+impact factor	影响因子
+h-index	h 指数
+ethics approval	伦理批准
+anonymization	匿名化
+corresponding author	通讯作者
+manuscript	稿件
+journal	期刊
+conference paper	会议论文
+proceedings	会议论文集
+reviewer	审稿人
+revision	修订
+acceptance	接收
+rejection	拒稿
+camera-ready	终稿
+research proposal	研究计划书
+research objective	研究目标
+research method	研究方法
+research ethics	研究伦理
+cohort study	队列研究
+case-control study	病例对照研究
+field experiment	现场实验
+laboratory experiment	实验室实验
+data cleaning	数据清洗
+qualitative coding	定性编码
+generalizability	可推广性
+future work	未来工作

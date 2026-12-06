@@ -1,0 +1,61 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="AstraSearch.Mac.App"
+             RequestedThemeVariant="Dark">
+  <Application.Styles>
+    <FluentTheme DensityStyle="Compact" />
+    <Style Selector="Window">
+      <Setter Property="FontSize" Value="13" />
+      <Setter Property="Background" Value="#0D1015" />
+      <Setter Property="Foreground" Value="#E7E9ED" />
+    </Style>
+    <Style Selector="Button">
+      <Setter Property="Background" Value="#1A2029" />
+      <Setter Property="Foreground" Value="#E7E9ED" />
+      <Setter Property="BorderBrush" Value="#303845" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="Padding" Value="13,7" />
+      <Setter Property="MinHeight" Value="32" />
+    </Style>
+    <Style Selector="Button:pointerover /template/ ContentPresenter">
+      <Setter Property="Background" Value="#222B37" />
+      <Setter Property="BorderBrush" Value="#48566A" />
+    </Style>
+    <Style Selector="TextBox">
+      <Setter Property="Background" Value="#11161D" />
+      <Setter Property="Foreground" Value="#E7E9ED" />
+      <Setter Property="BorderBrush" Value="#303845" />
+      <Setter Property="SelectionBrush" Value="#5B7CFA" />
+    </Style>
+    <Style Selector="TextBlock.h1">
+      <Setter Property="FontSize" Value="24" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Foreground" Value="#F4F5F7" />
+    </Style>
+    <Style Selector="TextBlock.label">
+      <Setter Property="FontSize" Value="11" />
+      <Setter Property="Foreground" Value="#8C98A8" />
+    </Style>
+    <Style Selector="TextBlock.muted">
+      <Setter Property="Foreground" Value="#8C98A8" />
+    </Style>
+    <Style Selector="Border.card">
+      <Setter Property="Background" Value="#121820" />
+      <Setter Property="BorderBrush" Value="#252E3A" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="CornerRadius" Value="7" />
+      <Setter Property="Padding" Value="16" />
+    </Style>
+  </Application.Styles>
+</Application>

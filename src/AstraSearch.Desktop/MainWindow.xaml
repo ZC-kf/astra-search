@@ -1,0 +1,152 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<Window x:Class="AstraSearch.Desktop.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework"
+        Title="Astra Search"
+        Width="1280" Height="880" MinWidth="900" MinHeight="520"
+        Background="{DynamicResource MainSurfaceBrush}"
+        WindowStartupLocation="CenterScreen"
+        WindowStyle="None"
+        ResizeMode="CanResize"
+        StateChanged="Window_StateChanged"
+        Icon="pack://application:,,,/Assets/app.ico">
+    <shell:WindowChrome.WindowChrome>
+        <shell:WindowChrome CaptionHeight="0" ResizeBorderThickness="6" GlassFrameThickness="0" CornerRadius="0" UseAeroCaptionButtons="False" />
+    </shell:WindowChrome.WindowChrome>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="220" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0" Background="{DynamicResource RailBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,0,1,0">
+            <Grid Margin="18,26,18,16">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <StackPanel>
+                    <Grid Margin="0,0,0,44">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="38" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Grid Width="36" Height="36" HorizontalAlignment="Left" VerticalAlignment="Center">
+                            <Image x:Name="BrandMarkDay" Source="pack://application:,,,/Assets/brand-reticle-day.png" Stretch="Uniform" />
+                            <Image x:Name="BrandMarkStarDay" Source="pack://application:,,,/Assets/brand-star-day.png" Stretch="Uniform" Visibility="Collapsed" />
+                            <Image x:Name="BrandMarkNight" Source="pack://application:,,,/Assets/brand-reticle-night.png" Stretch="Uniform" Visibility="Collapsed" />
+                            <Image x:Name="BrandMarkStarNight" Source="pack://application:,,,/Assets/brand-star-night.png" Stretch="Uniform" Visibility="Collapsed" />
+                        </Grid>
+                        <StackPanel Grid.Column="1" Margin="11,0,0,0" VerticalAlignment="Center">
+                            <TextBlock Text="ASTRA" Style="{StaticResource BrandTitle}" />
+                            <TextBlock Text="S E A R C H" FontFamily="{StaticResource MonoFont}" FontSize="8" Foreground="{DynamicResource DimBrush}" Margin="0,3,0,0" />
+                        </StackPanel>
+                    </Grid>
+
+                    <TextBlock Text="W O R K S P A C E" Style="{StaticResource LabelText}" Margin="12,0,0,10" />
+                    <RadioButton x:Name="NavHome" Style="{StaticResource NavButton}" GroupName="Nav" Tag="home" IsChecked="True" Checked="Nav_Checked">
+                        <Grid>
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="26" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                            <TextBlock Text="01" Style="{StaticResource LabelText}" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" VerticalAlignment="Center" />
+                            <TextBlock Grid.Column="1" Text="工作台" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" />
+                        </Grid>
+                    </RadioButton>
+                    <RadioButton x:Name="NavResult" Style="{StaticResource NavButton}" GroupName="Nav" Tag="result" Checked="Nav_Checked">
+                        <Grid>
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="26" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                            <TextBlock Text="02" Style="{StaticResource LabelText}" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" VerticalAlignment="Center" />
+                            <TextBlock Grid.Column="1" Text="选区结果" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" />
+                        </Grid>
+                    </RadioButton>
+                    <RadioButton x:Name="NavWatch" Style="{StaticResource NavButton}" GroupName="Nav" Tag="watch" Checked="Nav_Checked">
+                        <Grid>
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="26" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                            <TextBlock Text="03" Style="{StaticResource LabelText}" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" VerticalAlignment="Center" />
+                            <TextBlock Grid.Column="1" Text="持续监看" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" />
+                        </Grid>
+                    </RadioButton>
+
+                    <TextBlock Text="P R E F E R E N C E S" Style="{StaticResource LabelText}" Margin="12,30,0,10" />
+                    <RadioButton x:Name="NavUsage" Style="{StaticResource NavButton}" GroupName="Nav" Tag="usage" Checked="Nav_Checked">
+                        <Grid>
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="26" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                            <TextBlock Text="04" Style="{StaticResource LabelText}" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" VerticalAlignment="Center" />
+                            <TextBlock Grid.Column="1" Text="用量" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" />
+                        </Grid>
+                    </RadioButton>
+                    <RadioButton x:Name="NavSkin" Style="{StaticResource NavButton}" GroupName="Nav" Tag="skin" Checked="Nav_Checked">
+                        <Grid>
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="26" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                            <TextBlock Text="05" Style="{StaticResource LabelText}" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" VerticalAlignment="Center" />
+                            <TextBlock Grid.Column="1" Text="光标外观" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" />
+                        </Grid>
+                    </RadioButton>
+                    <RadioButton x:Name="NavSettings" Style="{StaticResource NavButton}" GroupName="Nav" Tag="settings" Checked="Nav_Checked">
+                        <Grid>
+                            <Grid.ColumnDefinitions><ColumnDefinition Width="26" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+                            <TextBlock Text="06" Style="{StaticResource LabelText}" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" VerticalAlignment="Center" />
+                            <TextBlock Grid.Column="1" Text="应用设置" Foreground="{Binding Foreground, RelativeSource={RelativeSource AncestorType=RadioButton}}" />
+                        </Grid>
+                    </RadioButton>
+                </StackPanel>
+
+                <StackPanel Grid.Row="1">
+                    <Border BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,1,0,0" Padding="0,12,0,0" Margin="0,0,0,4">
+                        <StackPanel Orientation="Horizontal" Margin="10,0,0,0">
+                            <Ellipse Width="6" Height="6" Fill="{DynamicResource OkBrush}" Margin="0,0,8,0" VerticalAlignment="Center" />
+                            <TextBlock Text="本地就绪" Style="{StaticResource DimText}" />
+                            <TextBlock x:Name="AppVersionText" Text="v1.0.0" Style="{StaticResource MonoText}" Foreground="{DynamicResource DimBrush}" Margin="14,0,0,0" />
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Grid x:Name="MainContent" Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="60" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Border x:Name="HeaderBar" Grid.Row="0" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,0,0,1" Background="{DynamicResource MainSurfaceBrush}" MouseLeftButtonDown="Header_MouseLeftButtonDown">
+                <Grid Margin="32,0">
+                    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                        <TextBlock Text="WORKSPACE" Style="{StaticResource LabelText}" VerticalAlignment="Center" />
+                        <TextBlock Text="/" Foreground="{DynamicResource StrongStrokeBrush}" Margin="10,0" VerticalAlignment="Center" />
+                        <TextBlock x:Name="Crumb" Text="工作台" FontSize="12" Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" />
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                        <TextBlock x:Name="StatusText" Style="{StaticResource DimText}" VerticalAlignment="Center" Margin="0,0,14,0" TextTrimming="CharacterEllipsis" MaxWidth="420" />
+                        <Button Style="{StaticResource IconButton}" Click="Shortcut_Click" ToolTip="快捷键">
+                            <TextBlock Text="&#xE765;" FontFamily="{StaticResource IconFont}" FontSize="13" Foreground="{DynamicResource MutedBrush}" />
+                        </Button>
+                        <Button Style="{StaticResource IconButton}" Click="Maximize_Click" ToolTip="最大化 / 还原">
+                            <TextBlock x:Name="MaximizeGlyph" Text="&#xE922;" FontFamily="{StaticResource IconFont}" FontSize="11" Foreground="{DynamicResource MutedBrush}" />
+                        </Button>
+                        <Button Style="{StaticResource IconButton}" Click="Minimize_Click" ToolTip="最小化到托盘">
+                            <TextBlock Text="&#xE921;" FontFamily="{StaticResource IconFont}" FontSize="11" Foreground="{DynamicResource MutedBrush}" />
+                        </Button>
+                        <Button Style="{StaticResource IconButton}" Click="Close_Click" ToolTip="关闭面板（托盘继续运行）">
+                            <TextBlock Text="&#xE8BB;" FontFamily="{StaticResource IconFont}" FontSize="11" Foreground="{DynamicResource MutedBrush}" />
+                        </Button>
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <ContentControl x:Name="PageHost" Grid.Row="1" Background="Transparent" />
+        </Grid>
+    </Grid>
+</Window>

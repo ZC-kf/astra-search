@@ -1,0 +1,77 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<UserControl x:Class="AstraSearch.Desktop.Views.WatchView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:views="clr-namespace:AstraSearch.Desktop.Views"
+             Background="Transparent">
+    <Border Style="{StaticResource Card}" Padding="0" ClipToBounds="True">
+        <Grid>
+            <views:PageBackdrop />
+            <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                <Grid MaxWidth="1360" Margin="44,32,44,36">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <Grid Grid.Row="0" Margin="0,0,0,22">
+                        <StackPanel>
+                            <TextBlock Text="持续监看" Style="{StaticResource PageTitle}" />
+                            <TextBlock Text="保存的任务可以复用；新任务从框选区域开始。" Style="{StaticResource MutedText}" Margin="0,7,0,0" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Top">
+                            <TextBlock Text="WATCH / 任务库" Style="{StaticResource LabelText}" VerticalAlignment="Center" Margin="0,0,16,0" />
+                            <Button x:Name="NewWatchButton" Style="{StaticResource PrimaryButton}" Content="新建监看" Click="New_Click" />
+                        </StackPanel>
+                    </Grid>
+
+                    <Border Grid.Row="1" Style="{StaticResource Card}" Padding="18,15" Margin="0,0,0,18">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel Grid.Column="0" Margin="0,0,16,0">
+                                <TextBlock Text="CURRENT RUN" Style="{StaticResource LabelText}" />
+                                <TextBlock x:Name="RunTitle" Text="没有正在运行的监看" FontSize="16" FontWeight="SemiBold" Margin="0,4,0,0" TextTrimming="CharacterEllipsis" />
+                                <TextBlock x:Name="RunStatus" Text="从任务库开始，或按 Ctrl+Shift+F7 框选一个新区域。" Style="{StaticResource DimText}" Margin="0,4,0,0" TextWrapping="Wrap" />
+                                <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                                    <TextBlock x:Name="RunModelText" Text="模型：跟随当前模型"
+                                               Style="{StaticResource MonoText}" Foreground="{DynamicResource MutedBrush}"
+                                               VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+                                    <Button x:Name="RunModelButton" Style="{StaticResource SecondaryButton}" Content="模型与思考"
+                                            Height="28" MinHeight="0" Padding="9,0" FontSize="11" Margin="10,0,0,0"
+                                            Click="RunModel_Click" IsEnabled="False" />
+                                </StackPanel>
+                            </StackPanel>
+                            <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                                <Button x:Name="PauseButton" Style="{StaticResource SecondaryButton}" Content="暂停" Height="36" Click="Pause_Click" IsEnabled="False" />
+                                <Button x:Name="StopButton" Style="{StaticResource DangerButton}" Content="停止" Height="36" Margin="8,0,0,0" Click="Stop_Click" IsEnabled="False" />
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+
+                    <Grid Grid.Row="2">
+                        <StackPanel x:Name="TasksPanel" />
+                        <StackPanel x:Name="EmptyState" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="20,40,20,60">
+                            <TextBlock Text="还没有保存的监看任务" FontSize="18" FontWeight="SemiBold" HorizontalAlignment="Center" />
+                            <TextBlock Text="新建任务后，可以绑定来源窗口和区域，下次直接复用。" Style="{StaticResource DimText}" TextAlignment="Center" TextWrapping="Wrap" Margin="0,7,0,0" />
+                            <Button Style="{StaticResource SecondaryButton}" Content="框选并新建" HorizontalAlignment="Center" Margin="0,16,0,0" Click="New_Click" />
+                        </StackPanel>
+                    </Grid>
+                </Grid>
+            </ScrollViewer>
+        </Grid>
+    </Border>
+</UserControl>

@@ -1,0 +1,1341 @@
+source	target	source_lang	target_lang
+你好	hello	zh-Hans	en
+你好	こんにちは	zh-Hans	ja
+你好	안녕하세요	zh-Hans	ko
+你好	bonjour	zh-Hans	fr
+你好	hallo	zh-Hans	de
+你好	hola	zh-Hans	es
+你好	здравствуйте	zh-Hans	ru
+你好	مرحبا	zh-Hans	ar
+hello	你好	en	zh-Hans
+hello	こんにちは	en	ja
+hello	안녕하세요	en	ko
+hello	bonjour	en	fr
+hello	hallo	en	de
+hello	hola	en	es
+hello	здравствуйте	en	ru
+hello	مرحبا	en	ar
+こんにちは	你好	ja	zh-Hans
+こんにちは	hello	ja	en
+こんにちは	안녕하세요	ja	ko
+こんにちは	bonjour	ja	fr
+こんにちは	hallo	ja	de
+こんにちは	hola	ja	es
+こんにちは	здравствуйте	ja	ru
+こんにちは	مرحبا	ja	ar
+안녕하세요	你好	ko	zh-Hans
+안녕하세요	hello	ko	en
+안녕하세요	こんにちは	ko	ja
+안녕하세요	bonjour	ko	fr
+안녕하세요	hallo	ko	de
+안녕하세요	hola	ko	es
+안녕하세요	здравствуйте	ko	ru
+안녕하세요	مرحبا	ko	ar
+谢谢	thank you	zh-Hans	en
+谢谢	ありがとう	zh-Hans	ja
+谢谢	감사합니다	zh-Hans	ko
+谢谢	merci	zh-Hans	fr
+谢谢	danke	zh-Hans	de
+谢谢	gracias	zh-Hans	es
+谢谢	спасибо	zh-Hans	ru
+谢谢	شكرا	zh-Hans	ar
+thank you	谢谢	en	zh-Hans
+thank you	ありがとう	en	ja
+thank you	감사합니다	en	ko
+thank you	merci	en	fr
+thank you	danke	en	de
+thank you	gracias	en	es
+thank you	спасибо	en	ru
+thank you	شكرا	en	ar
+ありがとう	谢谢	ja	zh-Hans
+ありがとう	thank you	ja	en
+ありがとう	감사합니다	ja	ko
+ありがとう	merci	ja	fr
+ありがとう	danke	ja	de
+ありがとう	gracias	ja	es
+ありがとう	спасибо	ja	ru
+ありがとう	شكرا	ja	ar
+감사합니다	谢谢	ko	zh-Hans
+감사합니다	thank you	ko	en
+감사합니다	ありがとう	ko	ja
+감사합니다	merci	ko	fr
+감사합니다	danke	ko	de
+감사합니다	gracias	ko	es
+감사합니다	спасибо	ko	ru
+감사합니다	شكرا	ko	ar
+再见	goodbye	zh-Hans	en
+再见	さようなら	zh-Hans	ja
+再见	안녕히 가세요	zh-Hans	ko
+再见	au revoir	zh-Hans	fr
+再见	auf Wiedersehen	zh-Hans	de
+再见	adiós	zh-Hans	es
+再见	до свидания	zh-Hans	ru
+再见	وداعا	zh-Hans	ar
+goodbye	再见	en	zh-Hans
+goodbye	さようなら	en	ja
+goodbye	안녕히 가세요	en	ko
+goodbye	au revoir	en	fr
+goodbye	auf Wiedersehen	en	de
+goodbye	adiós	en	es
+goodbye	до свидания	en	ru
+goodbye	وداعا	en	ar
+さようなら	再见	ja	zh-Hans
+さようなら	goodbye	ja	en
+さようなら	안녕히 가세요	ja	ko
+さようなら	au revoir	ja	fr
+さようなら	auf Wiedersehen	ja	de
+さようなら	adiós	ja	es
+さようなら	до свидания	ja	ru
+さようなら	وداعا	ja	ar
+안녕히 가세요	再见	ko	zh-Hans
+안녕히 가세요	goodbye	ko	en
+안녕히 가세요	さようなら	ko	ja
+안녕히 가세요	au revoir	ko	fr
+안녕히 가세요	auf Wiedersehen	ko	de
+안녕히 가세요	adiós	ko	es
+안녕히 가세요	до свидания	ko	ru
+안녕히 가세요	وداعا	ko	ar
+请	please	zh-Hans	en
+请	お願いします	zh-Hans	ja
+请	부탁합니다	zh-Hans	ko
+请	s'il vous plaît	zh-Hans	fr
+请	bitte	zh-Hans	de
+请	por favor	zh-Hans	es
+请	пожалуйста	zh-Hans	ru
+请	من فضلك	zh-Hans	ar
+please	请	en	zh-Hans
+please	お願いします	en	ja
+please	부탁합니다	en	ko
+please	s'il vous plaît	en	fr
+please	bitte	en	de
+please	por favor	en	es
+please	пожалуйста	en	ru
+please	من فضلك	en	ar
+お願いします	请	ja	zh-Hans
+お願いします	please	ja	en
+お願いします	부탁합니다	ja	ko
+お願いします	s'il vous plaît	ja	fr
+お願いします	bitte	ja	de
+お願いします	por favor	ja	es
+お願いします	пожалуйста	ja	ru
+お願いします	من فضلك	ja	ar
+부탁합니다	请	ko	zh-Hans
+부탁합니다	please	ko	en
+부탁합니다	お願いします	ko	ja
+부탁합니다	s'il vous plaît	ko	fr
+부탁합니다	bitte	ko	de
+부탁합니다	por favor	ko	es
+부탁합니다	пожалуйста	ko	ru
+부탁합니다	من فضلك	ko	ar
+对不起	sorry	zh-Hans	en
+对不起	ごめんなさい	zh-Hans	ja
+对不起	죄송합니다	zh-Hans	ko
+对不起	désolé	zh-Hans	fr
+对不起	entschuldigung	zh-Hans	de
+对不起	lo siento	zh-Hans	es
+对不起	извините	zh-Hans	ru
+对不起	آسف	zh-Hans	ar
+sorry	对不起	en	zh-Hans
+sorry	ごめんなさい	en	ja
+sorry	죄송합니다	en	ko
+sorry	désolé	en	fr
+sorry	entschuldigung	en	de
+sorry	lo siento	en	es
+sorry	извините	en	ru
+sorry	آسف	en	ar
+ごめんなさい	对不起	ja	zh-Hans
+ごめんなさい	sorry	ja	en
+ごめんなさい	죄송합니다	ja	ko
+ごめんなさい	désolé	ja	fr
+ごめんなさい	entschuldigung	ja	de
+ごめんなさい	lo siento	ja	es
+ごめんなさい	извините	ja	ru
+ごめんなさい	آسف	ja	ar
+죄송합니다	对不起	ko	zh-Hans
+죄송합니다	sorry	ko	en
+죄송합니다	ごめんなさい	ko	ja
+죄송합니다	désolé	ko	fr
+죄송합니다	entschuldigung	ko	de
+죄송합니다	lo siento	ko	es
+죄송합니다	извините	ko	ru
+죄송합니다	آسف	ko	ar
+早上好	good morning	zh-Hans	en
+早上好	おはようございます	zh-Hans	ja
+早上好	좋은 아침입니다	zh-Hans	ko
+早上好	bonjour	zh-Hans	fr
+早上好	guten Morgen	zh-Hans	de
+早上好	buenos días	zh-Hans	es
+早上好	доброе утро	zh-Hans	ru
+早上好	صباح الخير	zh-Hans	ar
+good morning	早上好	en	zh-Hans
+good morning	おはようございます	en	ja
+good morning	좋은 아침입니다	en	ko
+good morning	bonjour	en	fr
+good morning	guten Morgen	en	de
+good morning	buenos días	en	es
+good morning	доброе утро	en	ru
+good morning	صباح الخير	en	ar
+おはようございます	早上好	ja	zh-Hans
+おはようございます	good morning	ja	en
+おはようございます	좋은 아침입니다	ja	ko
+おはようございます	bonjour	ja	fr
+おはようございます	guten Morgen	ja	de
+おはようございます	buenos días	ja	es
+おはようございます	доброе утро	ja	ru
+おはようございます	صباح الخير	ja	ar
+좋은 아침입니다	早上好	ko	zh-Hans
+좋은 아침입니다	good morning	ko	en
+좋은 아침입니다	おはようございます	ko	ja
+좋은 아침입니다	bonjour	ko	fr
+좋은 아침입니다	guten Morgen	ko	de
+좋은 아침입니다	buenos días	ko	es
+좋은 아침입니다	доброе утро	ko	ru
+좋은 아침입니다	صباح الخير	ko	ar
+晚安	good night	zh-Hans	en
+晚安	おやすみなさい	zh-Hans	ja
+晚安	잘 자요	zh-Hans	ko
+晚安	bonne nuit	zh-Hans	fr
+晚安	gute Nacht	zh-Hans	de
+晚安	buenas noches	zh-Hans	es
+晚安	спокойной ночи	zh-Hans	ru
+晚安	تصبح على خير	zh-Hans	ar
+good night	晚安	en	zh-Hans
+good night	おやすみなさい	en	ja
+good night	잘 자요	en	ko
+good night	bonne nuit	en	fr
+good night	gute Nacht	en	de
+good night	buenas noches	en	es
+good night	спокойной ночи	en	ru
+good night	تصبح على خير	en	ar
+おやすみなさい	晚安	ja	zh-Hans
+おやすみなさい	good night	ja	en
+おやすみなさい	잘 자요	ja	ko
+おやすみなさい	bonne nuit	ja	fr
+おやすみなさい	gute Nacht	ja	de
+おやすみなさい	buenas noches	ja	es
+おやすみなさい	спокойной ночи	ja	ru
+おやすみなさい	تصبح على خير	ja	ar
+잘 자요	晚安	ko	zh-Hans
+잘 자요	good night	ko	en
+잘 자요	おやすみなさい	ko	ja
+잘 자요	bonne nuit	ko	fr
+잘 자요	gute Nacht	ko	de
+잘 자요	buenas noches	ko	es
+잘 자요	спокойной ночи	ko	ru
+잘 자요	تصبح على خير	ko	ar
+你好吗	how are you	zh-Hans	en
+你好吗	お元気ですか	zh-Hans	ja
+你好吗	잘 지내세요?	zh-Hans	ko
+你好吗	comment allez-vous	zh-Hans	fr
+你好吗	wie geht es Ihnen	zh-Hans	de
+你好吗	¿cómo está?	zh-Hans	es
+你好吗	как дела	zh-Hans	ru
+你好吗	كيف حالك	zh-Hans	ar
+how are you	你好吗	en	zh-Hans
+how are you	お元気ですか	en	ja
+how are you	잘 지내세요?	en	ko
+how are you	comment allez-vous	en	fr
+how are you	wie geht es Ihnen	en	de
+how are you	¿cómo está?	en	es
+how are you	как дела	en	ru
+how are you	كيف حالك	en	ar
+お元気ですか	你好吗	ja	zh-Hans
+お元気ですか	how are you	ja	en
+お元気ですか	잘 지내세요?	ja	ko
+お元気ですか	comment allez-vous	ja	fr
+お元気ですか	wie geht es Ihnen	ja	de
+お元気ですか	¿cómo está?	ja	es
+お元気ですか	как дела	ja	ru
+お元気ですか	كيف حالك	ja	ar
+잘 지내세요?	你好吗	ko	zh-Hans
+잘 지내세요?	how are you	ko	en
+잘 지내세요?	お元気ですか	ko	ja
+잘 지내세요?	comment allez-vous	ko	fr
+잘 지내세요?	wie geht es Ihnen	ko	de
+잘 지내세요?	¿cómo está?	ko	es
+잘 지내세요?	как дела	ko	ru
+잘 지내세요?	كيف حالك	ko	ar
+很高兴认识你	nice to meet you	zh-Hans	en
+很高兴认识你	はじめまして	zh-Hans	ja
+很高兴认识你	만나서 반갑습니다	zh-Hans	ko
+很高兴认识你	enchanté	zh-Hans	fr
+很高兴认识你	freut mich	zh-Hans	de
+很高兴认识你	mucho gusto	zh-Hans	es
+很高兴认识你	приятно познакомиться	zh-Hans	ru
+很高兴认识你	سعيد بلقائك	zh-Hans	ar
+nice to meet you	很高兴认识你	en	zh-Hans
+nice to meet you	はじめまして	en	ja
+nice to meet you	만나서 반갑습니다	en	ko
+nice to meet you	enchanté	en	fr
+nice to meet you	freut mich	en	de
+nice to meet you	mucho gusto	en	es
+nice to meet you	приятно познакомиться	en	ru
+nice to meet you	سعيد بلقائك	en	ar
+はじめまして	很高兴认识你	ja	zh-Hans
+はじめまして	nice to meet you	ja	en
+はじめまして	만나서 반갑습니다	ja	ko
+はじめまして	enchanté	ja	fr
+はじめまして	freut mich	ja	de
+はじめまして	mucho gusto	ja	es
+はじめまして	приятно познакомиться	ja	ru
+はじめまして	سعيد بلقائك	ja	ar
+만나서 반갑습니다	很高兴认识你	ko	zh-Hans
+만나서 반갑습니다	nice to meet you	ko	en
+만나서 반갑습니다	はじめまして	ko	ja
+만나서 반갑습니다	enchanté	ko	fr
+만나서 반갑습니다	freut mich	ko	de
+만나서 반갑습니다	mucho gusto	ko	es
+만나서 반갑습니다	приятно познакомиться	ko	ru
+만나서 반갑습니다	سعيد بلقائك	ko	ar
+我不明白	I don't understand	zh-Hans	en
+我不明白	わかりません	zh-Hans	ja
+我不明白	이해하지 못했습니다	zh-Hans	ko
+我不明白	je ne comprends pas	zh-Hans	fr
+我不明白	ich verstehe nicht	zh-Hans	de
+我不明白	no entiendo	zh-Hans	es
+我不明白	я не понимаю	zh-Hans	ru
+我不明白	لا أفهم	zh-Hans	ar
+I don't understand	我不明白	en	zh-Hans
+I don't understand	わかりません	en	ja
+I don't understand	이해하지 못했습니다	en	ko
+I don't understand	je ne comprends pas	en	fr
+I don't understand	ich verstehe nicht	en	de
+I don't understand	no entiendo	en	es
+I don't understand	я не понимаю	en	ru
+I don't understand	لا أفهم	en	ar
+わかりません	我不明白	ja	zh-Hans
+わかりません	I don't understand	ja	en
+わかりません	이해하지 못했습니다	ja	ko
+わかりません	je ne comprends pas	ja	fr
+わかりません	ich verstehe nicht	ja	de
+わかりません	no entiendo	ja	es
+わかりません	я не понимаю	ja	ru
+わかりません	لا أفهم	ja	ar
+이해하지 못했습니다	我不明白	ko	zh-Hans
+이해하지 못했습니다	I don't understand	ko	en
+이해하지 못했습니다	わかりません	ko	ja
+이해하지 못했습니다	je ne comprends pas	ko	fr
+이해하지 못했습니다	ich verstehe nicht	ko	de
+이해하지 못했습니다	no entiendo	ko	es
+이해하지 못했습니다	я не понимаю	ko	ru
+이해하지 못했습니다	لا أفهم	ko	ar
+多少钱	how much is it	zh-Hans	en
+多少钱	いくらですか	zh-Hans	ja
+多少钱	얼마예요?	zh-Hans	ko
+多少钱	combien ça coûte	zh-Hans	fr
+多少钱	wie viel kostet es	zh-Hans	de
+多少钱	¿cuánto cuesta?	zh-Hans	es
+多少钱	сколько это стоит	zh-Hans	ru
+多少钱	كم الثمن	zh-Hans	ar
+how much is it	多少钱	en	zh-Hans
+how much is it	いくらですか	en	ja
+how much is it	얼마예요?	en	ko
+how much is it	combien ça coûte	en	fr
+how much is it	wie viel kostet es	en	de
+how much is it	¿cuánto cuesta?	en	es
+how much is it	сколько это стоит	en	ru
+how much is it	كم الثمن	en	ar
+いくらですか	多少钱	ja	zh-Hans
+いくらですか	how much is it	ja	en
+いくらですか	얼마예요?	ja	ko
+いくらですか	combien ça coûte	ja	fr
+いくらですか	wie viel kostet es	ja	de
+いくらですか	¿cuánto cuesta?	ja	es
+いくらですか	сколько это стоит	ja	ru
+いくらですか	كم الثمن	ja	ar
+얼마예요?	多少钱	ko	zh-Hans
+얼마예요?	how much is it	ko	en
+얼마예요?	いくらですか	ko	ja
+얼마예요?	combien ça coûte	ko	fr
+얼마예요?	wie viel kostet es	ko	de
+얼마예요?	¿cuánto cuesta?	ko	es
+얼마예요?	сколько это стоит	ko	ru
+얼마예요?	كم الثمن	ko	ar
+洗手间在哪里	where is the restroom	zh-Hans	en
+洗手间在哪里	トイレはどこですか	zh-Hans	ja
+洗手间在哪里	화장실은 어디예요?	zh-Hans	ko
+洗手间在哪里	où sont les toilettes	zh-Hans	fr
+洗手间在哪里	wo ist die Toilette	zh-Hans	de
+洗手间在哪里	¿dónde está el baño?	zh-Hans	es
+洗手间在哪里	где туалет	zh-Hans	ru
+洗手间在哪里	أين الحمام	zh-Hans	ar
+where is the restroom	洗手间在哪里	en	zh-Hans
+where is the restroom	トイレはどこですか	en	ja
+where is the restroom	화장실은 어디예요?	en	ko
+where is the restroom	où sont les toilettes	en	fr
+where is the restroom	wo ist die Toilette	en	de
+where is the restroom	¿dónde está el baño?	en	es
+where is the restroom	где туалет	en	ru
+where is the restroom	أين الحمام	en	ar
+トイレはどこですか	洗手间在哪里	ja	zh-Hans
+トイレはどこですか	where is the restroom	ja	en
+トイレはどこですか	화장실은 어디예요?	ja	ko
+トイレはどこですか	où sont les toilettes	ja	fr
+トイレはどこですか	wo ist die Toilette	ja	de
+トイレはどこですか	¿dónde está el baño?	ja	es
+トイレはどこですか	где туалет	ja	ru
+トイレはどこですか	أين الحمام	ja	ar
+화장실은 어디예요?	洗手间在哪里	ko	zh-Hans
+화장실은 어디예요?	where is the restroom	ko	en
+화장실은 어디예요?	トイレはどこですか	ko	ja
+화장실은 어디예요?	où sont les toilettes	ko	fr
+화장실은 어디예요?	wo ist die Toilette	ko	de
+화장실은 어디예요?	¿dónde está el baño?	ko	es
+화장실은 어디예요?	где туалет	ko	ru
+화장실은 어디예요?	أين الحمام	ko	ar
+救命	help	zh-Hans	en
+救命	助けて	zh-Hans	ja
+救命	도와주세요	zh-Hans	ko
+救命	au secours	zh-Hans	fr
+救命	Hilfe	zh-Hans	de
+救命	socorro	zh-Hans	es
+救命	помогите	zh-Hans	ru
+救命	ساعدني	zh-Hans	ar
+help	救命	en	zh-Hans
+help	助けて	en	ja
+help	도와주세요	en	ko
+help	au secours	en	fr
+help	Hilfe	en	de
+help	socorro	en	es
+help	помогите	en	ru
+help	ساعدني	en	ar
+助けて	救命	ja	zh-Hans
+助けて	help	ja	en
+助けて	도와주세요	ja	ko
+助けて	au secours	ja	fr
+助けて	Hilfe	ja	de
+助けて	socorro	ja	es
+助けて	помогите	ja	ru
+助けて	ساعدني	ja	ar
+도와주세요	救命	ko	zh-Hans
+도와주세요	help	ko	en
+도와주세요	助けて	ko	ja
+도와주세요	au secours	ko	fr
+도와주세요	Hilfe	ko	de
+도와주세요	socorro	ko	es
+도와주세요	помогите	ko	ru
+도와주세요	ساعدني	ko	ar
+水	water	zh-Hans	en
+水	水	zh-Hans	ja
+水	물	zh-Hans	ko
+水	eau	zh-Hans	fr
+水	Wasser	zh-Hans	de
+水	agua	zh-Hans	es
+水	вода	zh-Hans	ru
+水	ماء	zh-Hans	ar
+water	水	en	zh-Hans
+water	水	en	ja
+water	물	en	ko
+water	eau	en	fr
+water	Wasser	en	de
+water	agua	en	es
+water	вода	en	ru
+water	ماء	en	ar
+水	水	ja	zh-Hans
+水	water	ja	en
+水	물	ja	ko
+水	eau	ja	fr
+水	Wasser	ja	de
+水	agua	ja	es
+水	вода	ja	ru
+水	ماء	ja	ar
+물	水	ko	zh-Hans
+물	water	ko	en
+물	水	ko	ja
+물	eau	ko	fr
+물	Wasser	ko	de
+물	agua	ko	es
+물	вода	ko	ru
+물	ماء	ko	ar
+食物	food	zh-Hans	en
+食物	食べ物	zh-Hans	ja
+食物	음식	zh-Hans	ko
+食物	nourriture	zh-Hans	fr
+食物	Essen	zh-Hans	de
+食物	comida	zh-Hans	es
+食物	еда	zh-Hans	ru
+食物	طعام	zh-Hans	ar
+food	食物	en	zh-Hans
+food	食べ物	en	ja
+food	음식	en	ko
+food	nourriture	en	fr
+food	Essen	en	de
+food	comida	en	es
+food	еда	en	ru
+food	طعام	en	ar
+食べ物	食物	ja	zh-Hans
+食べ物	food	ja	en
+食べ物	음식	ja	ko
+食べ物	nourriture	ja	fr
+食べ物	Essen	ja	de
+食べ物	comida	ja	es
+食べ物	еда	ja	ru
+食べ物	طعام	ja	ar
+음식	食物	ko	zh-Hans
+음식	food	ko	en
+음식	食べ物	ko	ja
+음식	nourriture	ko	fr
+음식	Essen	ko	de
+음식	comida	ko	es
+음식	еда	ko	ru
+음식	طعام	ko	ar
+机场	airport	zh-Hans	en
+机场	空港	zh-Hans	ja
+机场	공항	zh-Hans	ko
+机场	aéroport	zh-Hans	fr
+机场	Flughafen	zh-Hans	de
+机场	aeropuerto	zh-Hans	es
+机场	аэропорт	zh-Hans	ru
+机场	مطار	zh-Hans	ar
+airport	机场	en	zh-Hans
+airport	空港	en	ja
+airport	공항	en	ko
+airport	aéroport	en	fr
+airport	Flughafen	en	de
+airport	aeropuerto	en	es
+airport	аэропорт	en	ru
+airport	مطار	en	ar
+空港	机场	ja	zh-Hans
+空港	airport	ja	en
+空港	공항	ja	ko
+空港	aéroport	ja	fr
+空港	Flughafen	ja	de
+空港	aeropuerto	ja	es
+空港	аэропорт	ja	ru
+空港	مطار	ja	ar
+공항	机场	ko	zh-Hans
+공항	airport	ko	en
+공항	空港	ko	ja
+공항	aéroport	ko	fr
+공항	Flughafen	ko	de
+공항	aeropuerto	ko	es
+공항	аэропорт	ko	ru
+공항	مطار	ko	ar
+酒店	hotel	zh-Hans	en
+酒店	ホテル	zh-Hans	ja
+酒店	호텔	zh-Hans	ko
+酒店	hôtel	zh-Hans	fr
+酒店	Hotel	zh-Hans	de
+酒店	hotel	zh-Hans	es
+酒店	отель	zh-Hans	ru
+酒店	فندق	zh-Hans	ar
+hotel	酒店	en	zh-Hans
+hotel	ホテル	en	ja
+hotel	호텔	en	ko
+hotel	hôtel	en	fr
+hotel	Hotel	en	de
+hotel	hotel	en	es
+hotel	отель	en	ru
+hotel	فندق	en	ar
+ホテル	酒店	ja	zh-Hans
+ホテル	hotel	ja	en
+ホテル	호텔	ja	ko
+ホテル	hôtel	ja	fr
+ホテル	Hotel	ja	de
+ホテル	hotel	ja	es
+ホテル	отель	ja	ru
+ホテル	فندق	ja	ar
+호텔	酒店	ko	zh-Hans
+호텔	hotel	ko	en
+호텔	ホテル	ko	ja
+호텔	hôtel	ko	fr
+호텔	Hotel	ko	de
+호텔	hotel	ko	es
+호텔	отель	ko	ru
+호텔	فندق	ko	ar
+医院	hospital	zh-Hans	en
+医院	病院	zh-Hans	ja
+医院	병원	zh-Hans	ko
+医院	hôpital	zh-Hans	fr
+医院	Krankenhaus	zh-Hans	de
+医院	hospital	zh-Hans	es
+医院	больница	zh-Hans	ru
+医院	مستشفى	zh-Hans	ar
+hospital	医院	en	zh-Hans
+hospital	病院	en	ja
+hospital	병원	en	ko
+hospital	hôpital	en	fr
+hospital	Krankenhaus	en	de
+hospital	hospital	en	es
+hospital	больница	en	ru
+hospital	مستشفى	en	ar
+病院	医院	ja	zh-Hans
+病院	hospital	ja	en
+病院	병원	ja	ko
+病院	hôpital	ja	fr
+病院	Krankenhaus	ja	de
+病院	hospital	ja	es
+病院	больница	ja	ru
+病院	مستشفى	ja	ar
+병원	医院	ko	zh-Hans
+병원	hospital	ko	en
+병원	病院	ko	ja
+병원	hôpital	ko	fr
+병원	Krankenhaus	ko	de
+병원	hospital	ko	es
+병원	больница	ko	ru
+병원	مستشفى	ko	ar
+银行	bank	zh-Hans	en
+银行	銀行	zh-Hans	ja
+银行	은행	zh-Hans	ko
+银行	banque	zh-Hans	fr
+银行	Bank	zh-Hans	de
+银行	banco	zh-Hans	es
+银行	банк	zh-Hans	ru
+银行	بنك	zh-Hans	ar
+bank	银行	en	zh-Hans
+bank	銀行	en	ja
+bank	은행	en	ko
+bank	banque	en	fr
+bank	Bank	en	de
+bank	banco	en	es
+bank	банк	en	ru
+bank	بنك	en	ar
+銀行	银行	ja	zh-Hans
+銀行	bank	ja	en
+銀行	은행	ja	ko
+銀行	banque	ja	fr
+銀行	Bank	ja	de
+銀行	banco	ja	es
+銀行	банк	ja	ru
+銀行	بنك	ja	ar
+은행	银行	ko	zh-Hans
+은행	bank	ko	en
+은행	銀行	ko	ja
+은행	banque	ko	fr
+은행	Bank	ko	de
+은행	banco	ko	es
+은행	банк	ko	ru
+은행	بنك	ko	ar
+计算机	computer	zh-Hans	en
+计算机	コンピューター	zh-Hans	ja
+计算机	컴퓨터	zh-Hans	ko
+计算机	ordinateur	zh-Hans	fr
+计算机	Computer	zh-Hans	de
+计算机	computadora	zh-Hans	es
+计算机	компьютер	zh-Hans	ru
+计算机	حاسوب	zh-Hans	ar
+computer	计算机	en	zh-Hans
+computer	コンピューター	en	ja
+computer	컴퓨터	en	ko
+computer	ordinateur	en	fr
+computer	Computer	en	de
+computer	computadora	en	es
+computer	компьютер	en	ru
+computer	حاسوب	en	ar
+コンピューター	计算机	ja	zh-Hans
+コンピューター	computer	ja	en
+コンピューター	컴퓨터	ja	ko
+コンピューター	ordinateur	ja	fr
+コンピューター	Computer	ja	de
+コンピューター	computadora	ja	es
+コンピューター	компьютер	ja	ru
+コンピューター	حاسوب	ja	ar
+컴퓨터	计算机	ko	zh-Hans
+컴퓨터	computer	ko	en
+컴퓨터	コンピューター	ko	ja
+컴퓨터	ordinateur	ko	fr
+컴퓨터	Computer	ko	de
+컴퓨터	computadora	ko	es
+컴퓨터	компьютер	ko	ru
+컴퓨터	حاسوب	ko	ar
+网络	network	zh-Hans	en
+网络	ネットワーク	zh-Hans	ja
+网络	네트워크	zh-Hans	ko
+网络	réseau	zh-Hans	fr
+网络	Netzwerk	zh-Hans	de
+网络	red	zh-Hans	es
+网络	сеть	zh-Hans	ru
+网络	شبكة	zh-Hans	ar
+network	网络	en	zh-Hans
+network	ネットワーク	en	ja
+network	네트워크	en	ko
+network	réseau	en	fr
+network	Netzwerk	en	de
+network	red	en	es
+network	сеть	en	ru
+network	شبكة	en	ar
+ネットワーク	网络	ja	zh-Hans
+ネットワーク	network	ja	en
+ネットワーク	네트워크	ja	ko
+ネットワーク	réseau	ja	fr
+ネットワーク	Netzwerk	ja	de
+ネットワーク	red	ja	es
+ネットワーク	сеть	ja	ru
+ネットワーク	شبكة	ja	ar
+네트워크	网络	ko	zh-Hans
+네트워크	network	ko	en
+네트워크	ネットワーク	ko	ja
+네트워크	réseau	ko	fr
+네트워크	Netzwerk	ko	de
+네트워크	red	ko	es
+네트워크	сеть	ko	ru
+네트워크	شبكة	ko	ar
+软件	software	zh-Hans	en
+软件	ソフトウェア	zh-Hans	ja
+软件	소프트웨어	zh-Hans	ko
+软件	logiciel	zh-Hans	fr
+软件	Software	zh-Hans	de
+软件	software	zh-Hans	es
+软件	программное обеспечение	zh-Hans	ru
+软件	برمجيات	zh-Hans	ar
+software	软件	en	zh-Hans
+software	ソフトウェア	en	ja
+software	소프트웨어	en	ko
+software	logiciel	en	fr
+software	Software	en	de
+software	software	en	es
+software	программное обеспечение	en	ru
+software	برمجيات	en	ar
+ソフトウェア	软件	ja	zh-Hans
+ソフトウェア	software	ja	en
+ソフトウェア	소프트웨어	ja	ko
+ソフトウェア	logiciel	ja	fr
+ソフトウェア	Software	ja	de
+ソフトウェア	software	ja	es
+ソフトウェア	программное обеспечение	ja	ru
+ソフトウェア	برمجيات	ja	ar
+소프트웨어	软件	ko	zh-Hans
+소프트웨어	software	ko	en
+소프트웨어	ソフトウェア	ko	ja
+소프트웨어	logiciel	ko	fr
+소프트웨어	Software	ko	de
+소프트웨어	software	ko	es
+소프트웨어	программное обеспечение	ko	ru
+소프트웨어	برمجيات	ko	ar
+数据	data	zh-Hans	en
+数据	データ	zh-Hans	ja
+数据	데이터	zh-Hans	ko
+数据	données	zh-Hans	fr
+数据	Daten	zh-Hans	de
+数据	datos	zh-Hans	es
+数据	данные	zh-Hans	ru
+数据	بيانات	zh-Hans	ar
+data	数据	en	zh-Hans
+data	データ	en	ja
+data	데이터	en	ko
+data	données	en	fr
+data	Daten	en	de
+data	datos	en	es
+data	данные	en	ru
+data	بيانات	en	ar
+データ	数据	ja	zh-Hans
+データ	data	ja	en
+データ	데이터	ja	ko
+データ	données	ja	fr
+データ	Daten	ja	de
+データ	datos	ja	es
+データ	данные	ja	ru
+データ	بيانات	ja	ar
+데이터	数据	ko	zh-Hans
+데이터	data	ko	en
+데이터	データ	ko	ja
+데이터	données	ko	fr
+데이터	Daten	ko	de
+데이터	datos	ko	es
+데이터	данные	ko	ru
+데이터	بيانات	ko	ar
+安全	security	zh-Hans	en
+安全	セキュリティ	zh-Hans	ja
+安全	보안	zh-Hans	ko
+安全	sécurité	zh-Hans	fr
+安全	Sicherheit	zh-Hans	de
+安全	seguridad	zh-Hans	es
+安全	безопасность	zh-Hans	ru
+安全	أمن	zh-Hans	ar
+security	安全	en	zh-Hans
+security	セキュリティ	en	ja
+security	보안	en	ko
+security	sécurité	en	fr
+security	Sicherheit	en	de
+security	seguridad	en	es
+security	безопасность	en	ru
+security	أمن	en	ar
+セキュリティ	安全	ja	zh-Hans
+セキュリティ	security	ja	en
+セキュリティ	보안	ja	ko
+セキュリティ	sécurité	ja	fr
+セキュリティ	Sicherheit	ja	de
+セキュリティ	seguridad	ja	es
+セキュリティ	безопасность	ja	ru
+セキュリティ	أمن	ja	ar
+보안	安全	ko	zh-Hans
+보안	security	ko	en
+보안	セキュリティ	ko	ja
+보안	sécurité	ko	fr
+보안	Sicherheit	ko	de
+보안	seguridad	ko	es
+보안	безопасность	ko	ru
+보안	أمن	ko	ar
+文件	document	zh-Hans	en
+文件	文書	zh-Hans	ja
+文件	문서	zh-Hans	ko
+文件	document	zh-Hans	fr
+文件	Dokument	zh-Hans	de
+文件	documento	zh-Hans	es
+文件	документ	zh-Hans	ru
+文件	مستند	zh-Hans	ar
+document	文件	en	zh-Hans
+document	文書	en	ja
+document	문서	en	ko
+document	document	en	fr
+document	Dokument	en	de
+document	documento	en	es
+document	документ	en	ru
+document	مستند	en	ar
+文書	文件	ja	zh-Hans
+文書	document	ja	en
+文書	문서	ja	ko
+文書	document	ja	fr
+文書	Dokument	ja	de
+文書	documento	ja	es
+文書	документ	ja	ru
+文書	مستند	ja	ar
+문서	文件	ko	zh-Hans
+문서	document	ko	en
+문서	文書	ko	ja
+문서	document	ko	fr
+문서	Dokument	ko	de
+문서	documento	ko	es
+문서	документ	ko	ru
+문서	مستند	ko	ar
+研究	research	zh-Hans	en
+研究	研究	zh-Hans	ja
+研究	연구	zh-Hans	ko
+研究	recherche	zh-Hans	fr
+研究	Forschung	zh-Hans	de
+研究	investigación	zh-Hans	es
+研究	исследование	zh-Hans	ru
+研究	بحث	zh-Hans	ar
+research	研究	en	zh-Hans
+research	研究	en	ja
+research	연구	en	ko
+research	recherche	en	fr
+research	Forschung	en	de
+research	investigación	en	es
+research	исследование	en	ru
+research	بحث	en	ar
+研究	研究	ja	zh-Hans
+研究	research	ja	en
+研究	연구	ja	ko
+研究	recherche	ja	fr
+研究	Forschung	ja	de
+研究	investigación	ja	es
+研究	исследование	ja	ru
+研究	بحث	ja	ar
+연구	研究	ko	zh-Hans
+연구	research	ko	en
+연구	研究	ko	ja
+연구	recherche	ko	fr
+연구	Forschung	ko	de
+연구	investigación	ko	es
+연구	исследование	ko	ru
+연구	بحث	ko	ar
+合同	contract	zh-Hans	en
+合同	契約	zh-Hans	ja
+合同	계약	zh-Hans	ko
+合同	contrat	zh-Hans	fr
+合同	Vertrag	zh-Hans	de
+合同	contrato	zh-Hans	es
+合同	договор	zh-Hans	ru
+合同	عقد	zh-Hans	ar
+contract	合同	en	zh-Hans
+contract	契約	en	ja
+contract	계약	en	ko
+contract	contrat	en	fr
+contract	Vertrag	en	de
+contract	contrato	en	es
+contract	договор	en	ru
+contract	عقد	en	ar
+契約	合同	ja	zh-Hans
+契約	contract	ja	en
+契約	계약	ja	ko
+契約	contrat	ja	fr
+契約	Vertrag	ja	de
+契約	contrato	ja	es
+契約	договор	ja	ru
+契約	عقد	ja	ar
+계약	合同	ko	zh-Hans
+계약	contract	ko	en
+계약	契約	ko	ja
+계약	contrat	ko	fr
+계약	Vertrag	ko	de
+계약	contrato	ko	es
+계약	договор	ko	ru
+계약	عقد	ko	ar
+发票	invoice	zh-Hans	en
+发票	請求書	zh-Hans	ja
+发票	송장	zh-Hans	ko
+发票	facture	zh-Hans	fr
+发票	Rechnung	zh-Hans	de
+发票	factura	zh-Hans	es
+发票	счет	zh-Hans	ru
+发票	فاتورة	zh-Hans	ar
+invoice	发票	en	zh-Hans
+invoice	請求書	en	ja
+invoice	송장	en	ko
+invoice	facture	en	fr
+invoice	Rechnung	en	de
+invoice	factura	en	es
+invoice	счет	en	ru
+invoice	فاتورة	en	ar
+請求書	发票	ja	zh-Hans
+請求書	invoice	ja	en
+請求書	송장	ja	ko
+請求書	facture	ja	fr
+請求書	Rechnung	ja	de
+請求書	factura	ja	es
+請求書	счет	ja	ru
+請求書	فاتورة	ja	ar
+송장	发票	ko	zh-Hans
+송장	invoice	ko	en
+송장	請求書	ko	ja
+송장	facture	ko	fr
+송장	Rechnung	ko	de
+송장	factura	ko	es
+송장	счет	ko	ru
+송장	فاتورة	ko	ar
+会议	meeting	zh-Hans	en
+会议	会議	zh-Hans	ja
+会议	회의	zh-Hans	ko
+会议	réunion	zh-Hans	fr
+会议	Besprechung	zh-Hans	de
+会议	reunión	zh-Hans	es
+会议	встреча	zh-Hans	ru
+会议	اجتماع	zh-Hans	ar
+meeting	会议	en	zh-Hans
+meeting	会議	en	ja
+meeting	회의	en	ko
+meeting	réunion	en	fr
+meeting	Besprechung	en	de
+meeting	reunión	en	es
+meeting	встреча	en	ru
+meeting	اجتماع	en	ar
+会議	会议	ja	zh-Hans
+会議	meeting	ja	en
+会議	회의	ja	ko
+会議	réunion	ja	fr
+会議	Besprechung	ja	de
+会議	reunión	ja	es
+会議	встреча	ja	ru
+会議	اجتماع	ja	ar
+회의	会议	ko	zh-Hans
+회의	meeting	ko	en
+회의	会議	ko	ja
+회의	réunion	ko	fr
+회의	Besprechung	ko	de
+회의	reunión	ko	es
+회의	встреча	ko	ru
+회의	اجتماع	ko	ar
+截止日期	deadline	zh-Hans	en
+截止日期	締め切り	zh-Hans	ja
+截止日期	마감일	zh-Hans	ko
+截止日期	date limite	zh-Hans	fr
+截止日期	Frist	zh-Hans	de
+截止日期	fecha límite	zh-Hans	es
+截止日期	срок	zh-Hans	ru
+截止日期	موعد نهائي	zh-Hans	ar
+deadline	截止日期	en	zh-Hans
+deadline	締め切り	en	ja
+deadline	마감일	en	ko
+deadline	date limite	en	fr
+deadline	Frist	en	de
+deadline	fecha límite	en	es
+deadline	срок	en	ru
+deadline	موعد نهائي	en	ar
+締め切り	截止日期	ja	zh-Hans
+締め切り	deadline	ja	en
+締め切り	마감일	ja	ko
+締め切り	date limite	ja	fr
+締め切り	Frist	ja	de
+締め切り	fecha límite	ja	es
+締め切り	срок	ja	ru
+締め切り	موعد نهائي	ja	ar
+마감일	截止日期	ko	zh-Hans
+마감일	deadline	ko	en
+마감일	締め切り	ko	ja
+마감일	date limite	ko	fr
+마감일	Frist	ko	de
+마감일	fecha límite	ko	es
+마감일	срок	ko	ru
+마감일	موعد نهائي	ko	ar
+项目	project	zh-Hans	en
+项目	プロジェクト	zh-Hans	ja
+项目	프로젝트	zh-Hans	ko
+项目	projet	zh-Hans	fr
+项目	Projekt	zh-Hans	de
+项目	proyecto	zh-Hans	es
+项目	проект	zh-Hans	ru
+项目	مشروع	zh-Hans	ar
+project	项目	en	zh-Hans
+project	プロジェクト	en	ja
+project	프로젝트	en	ko
+project	projet	en	fr
+project	Projekt	en	de
+project	proyecto	en	es
+project	проект	en	ru
+project	مشروع	en	ar
+プロジェクト	项目	ja	zh-Hans
+プロジェクト	project	ja	en
+プロジェクト	프로젝트	ja	ko
+プロジェクト	projet	ja	fr
+プロジェクト	Projekt	ja	de
+プロジェクト	proyecto	ja	es
+プロジェクト	проект	ja	ru
+プロジェクト	مشروع	ja	ar
+프로젝트	项目	ko	zh-Hans
+프로젝트	project	ko	en
+프로젝트	プロジェクト	ko	ja
+프로젝트	projet	ko	fr
+프로젝트	Projekt	ko	de
+프로젝트	proyecto	ko	es
+프로젝트	проект	ko	ru
+프로젝트	مشروع	ko	ar
+报告	report	zh-Hans	en
+报告	レポート	zh-Hans	ja
+报告	보고서	zh-Hans	ko
+报告	rapport	zh-Hans	fr
+报告	Bericht	zh-Hans	de
+报告	informe	zh-Hans	es
+报告	отчет	zh-Hans	ru
+报告	تقرير	zh-Hans	ar
+report	报告	en	zh-Hans
+report	レポート	en	ja
+report	보고서	en	ko
+report	rapport	en	fr
+report	Bericht	en	de
+report	informe	en	es
+report	отчет	en	ru
+report	تقرير	en	ar
+レポート	报告	ja	zh-Hans
+レポート	report	ja	en
+レポート	보고서	ja	ko
+レポート	rapport	ja	fr
+レポート	Bericht	ja	de
+レポート	informe	ja	es
+レポート	отчет	ja	ru
+レポート	تقرير	ja	ar
+보고서	报告	ko	zh-Hans
+보고서	report	ko	en
+보고서	レポート	ko	ja
+보고서	rapport	ko	fr
+보고서	Bericht	ko	de
+보고서	informe	ko	es
+보고서	отчет	ko	ru
+보고서	تقرير	ko	ar
+分析	analysis	zh-Hans	en
+分析	分析	zh-Hans	ja
+分析	분석	zh-Hans	ko
+分析	analyse	zh-Hans	fr
+分析	Analyse	zh-Hans	de
+分析	análisis	zh-Hans	es
+分析	анализ	zh-Hans	ru
+分析	تحليل	zh-Hans	ar
+analysis	分析	en	zh-Hans
+analysis	分析	en	ja
+analysis	분석	en	ko
+analysis	analyse	en	fr
+analysis	Analyse	en	de
+analysis	análisis	en	es
+analysis	анализ	en	ru
+analysis	تحليل	en	ar
+分析	分析	ja	zh-Hans
+分析	analysis	ja	en
+分析	분석	ja	ko
+分析	analyse	ja	fr
+分析	Analyse	ja	de
+分析	análisis	ja	es
+分析	анализ	ja	ru
+分析	تحليل	ja	ar
+분석	分析	ko	zh-Hans
+분석	analysis	ko	en
+분석	分析	ko	ja
+분석	analyse	ko	fr
+분석	Analyse	ko	de
+분석	análisis	ko	es
+분석	анализ	ko	ru
+분석	تحليل	ko	ar
+系统	system	zh-Hans	en
+系统	システム	zh-Hans	ja
+系统	시스템	zh-Hans	ko
+系统	système	zh-Hans	fr
+系统	System	zh-Hans	de
+系统	sistema	zh-Hans	es
+系统	система	zh-Hans	ru
+系统	نظام	zh-Hans	ar
+system	系统	en	zh-Hans
+system	システム	en	ja
+system	시스템	en	ko
+system	système	en	fr
+system	System	en	de
+system	sistema	en	es
+system	система	en	ru
+system	نظام	en	ar
+システム	系统	ja	zh-Hans
+システム	system	ja	en
+システム	시스템	ja	ko
+システム	système	ja	fr
+システム	System	ja	de
+システム	sistema	ja	es
+システム	система	ja	ru
+システム	نظام	ja	ar
+시스템	系统	ko	zh-Hans
+시스템	system	ko	en
+시스템	システム	ko	ja
+시스템	système	ko	fr
+시스템	System	ko	de
+시스템	sistema	ko	es
+시스템	система	ko	ru
+시스템	نظام	ko	ar
+数据库	database	zh-Hans	en
+数据库	データベース	zh-Hans	ja
+数据库	데이터베이스	zh-Hans	ko
+数据库	base de données	zh-Hans	fr
+数据库	Datenbank	zh-Hans	de
+数据库	base de datos	zh-Hans	es
+数据库	база данных	zh-Hans	ru
+数据库	قاعدة بيانات	zh-Hans	ar
+database	数据库	en	zh-Hans
+database	データベース	en	ja
+database	데이터베이스	en	ko
+database	base de données	en	fr
+database	Datenbank	en	de
+database	base de datos	en	es
+database	база данных	en	ru
+database	قاعدة بيانات	en	ar
+データベース	数据库	ja	zh-Hans
+データベース	database	ja	en
+データベース	데이터베이스	ja	ko
+データベース	base de données	ja	fr
+データベース	Datenbank	ja	de
+データベース	base de datos	ja	es
+データベース	база данных	ja	ru
+データベース	قاعدة بيانات	ja	ar
+데이터베이스	数据库	ko	zh-Hans
+데이터베이스	database	ko	en
+데이터베이스	データベース	ko	ja
+데이터베이스	base de données	ko	fr
+데이터베이스	Datenbank	ko	de
+데이터베이스	base de datos	ko	es
+데이터베이스	база данных	ko	ru
+데이터베이스	قاعدة بيانات	ko	ar
+服务器	server	zh-Hans	en
+服务器	サーバー	zh-Hans	ja
+服务器	서버	zh-Hans	ko
+服务器	serveur	zh-Hans	fr
+服务器	Server	zh-Hans	de
+服务器	servidor	zh-Hans	es
+服务器	сервер	zh-Hans	ru
+服务器	خادم	zh-Hans	ar
+server	服务器	en	zh-Hans
+server	サーバー	en	ja
+server	서버	en	ko
+server	serveur	en	fr
+server	Server	en	de
+server	servidor	en	es
+server	сервер	en	ru
+server	خادم	en	ar
+サーバー	服务器	ja	zh-Hans
+サーバー	server	ja	en
+サーバー	서버	ja	ko
+サーバー	serveur	ja	fr
+サーバー	Server	ja	de
+サーバー	servidor	ja	es
+サーバー	сервер	ja	ru
+サーバー	خادم	ja	ar
+서버	服务器	ko	zh-Hans
+서버	server	ko	en
+서버	サーバー	ko	ja
+서버	serveur	ko	fr
+서버	Server	ko	de
+서버	servidor	ko	es
+서버	сервер	ko	ru
+서버	خادم	ko	ar
+云计算	cloud computing	zh-Hans	en
+云计算	クラウドコンピューティング	zh-Hans	ja
+云计算	클라우드 컴퓨팅	zh-Hans	ko
+云计算	informatique en nuage	zh-Hans	fr
+云计算	Cloud-Computing	zh-Hans	de
+云计算	computación en la nube	zh-Hans	es
+云计算	облачные вычисления	zh-Hans	ru
+云计算	الحوسبة السحابية	zh-Hans	ar
+cloud computing	云计算	en	zh-Hans
+cloud computing	クラウドコンピューティング	en	ja
+cloud computing	클라우드 컴퓨팅	en	ko
+cloud computing	informatique en nuage	en	fr
+cloud computing	Cloud-Computing	en	de
+cloud computing	computación en la nube	en	es
+cloud computing	облачные вычисления	en	ru
+cloud computing	الحوسبة السحابية	en	ar
+クラウドコンピューティング	云计算	ja	zh-Hans
+クラウドコンピューティング	cloud computing	ja	en
+クラウドコンピューティング	클라우드 컴퓨팅	ja	ko
+クラウドコンピューティング	informatique en nuage	ja	fr
+クラウドコンピューティング	Cloud-Computing	ja	de
+クラウドコンピューティング	computación en la nube	ja	es
+クラウドコンピューティング	облачные вычисления	ja	ru
+クラウドコンピューティング	الحوسبة السحابية	ja	ar
+클라우드 컴퓨팅	云计算	ko	zh-Hans
+클라우드 컴퓨팅	cloud computing	ko	en
+클라우드 컴퓨팅	クラウドコンピューティング	ko	ja
+클라우드 컴퓨팅	informatique en nuage	ko	fr
+클라우드 컴퓨팅	Cloud-Computing	ko	de
+클라우드 컴퓨팅	computación en la nube	ko	es
+클라우드 컴퓨팅	облачные вычисления	ko	ru
+클라우드 컴퓨팅	الحوسبة السحابية	ko	ar
+翻译	translation	zh-Hans	en
+翻译	翻訳	zh-Hans	ja
+翻译	번역	zh-Hans	ko
+翻译	traduction	zh-Hans	fr
+翻译	Übersetzung	zh-Hans	de
+翻译	traducción	zh-Hans	es
+翻译	перевод	zh-Hans	ru
+翻译	ترجمة	zh-Hans	ar
+translation	翻译	en	zh-Hans
+translation	翻訳	en	ja
+translation	번역	en	ko
+translation	traduction	en	fr
+translation	Übersetzung	en	de
+translation	traducción	en	es
+translation	перевод	en	ru
+translation	ترجمة	en	ar
+翻訳	翻译	ja	zh-Hans
+翻訳	translation	ja	en
+翻訳	번역	ja	ko
+翻訳	traduction	ja	fr
+翻訳	Übersetzung	ja	de
+翻訳	traducción	ja	es
+翻訳	перевод	ja	ru
+翻訳	ترجمة	ja	ar
+번역	翻译	ko	zh-Hans
+번역	translation	ko	en
+번역	翻訳	ko	ja
+번역	traduction	ko	fr
+번역	Übersetzung	ko	de
+번역	traducción	ko	es
+번역	перевод	ko	ru
+번역	ترجمة	ko	ar
+隐私	privacy	zh-Hans	en
+隐私	プライバシー	zh-Hans	ja
+隐私	개인정보 보호	zh-Hans	ko
+隐私	confidentialité	zh-Hans	fr
+隐私	Privatsphäre	zh-Hans	de
+隐私	privacidad	zh-Hans	es
+隐私	конфиденциальность	zh-Hans	ru
+隐私	خصوصية	zh-Hans	ar
+privacy	隐私	en	zh-Hans
+privacy	プライバシー	en	ja
+privacy	개인정보 보호	en	ko
+privacy	confidentialité	en	fr
+privacy	Privatsphäre	en	de
+privacy	privacidad	en	es
+privacy	конфиденциальность	en	ru
+privacy	خصوصية	en	ar
+プライバシー	隐私	ja	zh-Hans
+プライバシー	privacy	ja	en
+プライバシー	개인정보 보호	ja	ko
+プライバシー	confidentialité	ja	fr
+プライバシー	Privatsphäre	ja	de
+プライバシー	privacidad	ja	es
+プライバシー	конфиденциальность	ja	ru
+プライバシー	خصوصية	ja	ar
+개인정보 보호	隐私	ko	zh-Hans
+개인정보 보호	privacy	ko	en
+개인정보 보호	プライバシー	ko	ja
+개인정보 보호	confidentialité	ko	fr
+개인정보 보호	Privatsphäre	ko	de
+개인정보 보호	privacidad	ko	es
+개인정보 보호	конфиденциальность	ko	ru
+개인정보 보호	خصوصية	ko	ar
+人工智能	artificial intelligence	zh-Hans	en
+人工智能	人工知能	zh-Hans	ja
+人工智能	인공지능	zh-Hans	ko
+人工智能	intelligence artificielle	zh-Hans	fr
+人工智能	künstliche Intelligenz	zh-Hans	de
+人工智能	inteligencia artificial	zh-Hans	es
+人工智能	искусственный интеллект	zh-Hans	ru
+人工智能	الذكاء الاصطناعي	zh-Hans	ar
+artificial intelligence	人工智能	en	zh-Hans
+artificial intelligence	人工知能	en	ja
+artificial intelligence	인공지능	en	ko
+artificial intelligence	intelligence artificielle	en	fr
+artificial intelligence	künstliche Intelligenz	en	de
+artificial intelligence	inteligencia artificial	en	es
+artificial intelligence	искусственный интеллект	en	ru
+artificial intelligence	الذكاء الاصطناعي	en	ar
+人工知能	人工智能	ja	zh-Hans
+人工知能	artificial intelligence	ja	en
+人工知能	인공지능	ja	ko
+人工知能	intelligence artificielle	ja	fr
+人工知能	künstliche Intelligenz	ja	de
+人工知能	inteligencia artificial	ja	es
+人工知能	искусственный интеллект	ja	ru
+人工知能	الذكاء الاصطناعي	ja	ar
+인공지능	人工智能	ko	zh-Hans
+인공지능	artificial intelligence	ko	en
+인공지능	人工知能	ko	ja
+인공지능	intelligence artificielle	ko	fr
+인공지능	künstliche Intelligenz	ko	de
+인공지능	inteligencia artificial	ko	es
+인공지능	искусственный интеллект	ko	ru
+인공지능	الذكاء الاصطناعي	ko	ar
+请慢用	enjoy your meal	zh-Hans	en
+请慢用	bon appétit	zh-Hans	fr
+请慢用	guten Appetit	zh-Hans	de
+请慢用	buen provecho	zh-Hans	es
+请慢用	приятного аппетита	zh-Hans	ru
+请慢用	بالهناء والشفاء	zh-Hans	ar
+enjoy your meal	请慢用	en	zh-Hans
+enjoy your meal	bon appétit	en	fr
+enjoy your meal	guten Appetit	en	de
+enjoy your meal	buen provecho	en	es
+enjoy your meal	приятного аппетита	en	ru
+enjoy your meal	بالهناء والشفاء	en	ar
+一路顺风	have a safe trip	zh-Hans	en
+一路顺风	bon voyage	zh-Hans	fr
+一路顺风	gute Reise	zh-Hans	de
+一路顺风	buen viaje	zh-Hans	es
+一路顺风	счастливого пути	zh-Hans	ru
+一路顺风	رحلة سعيدة	zh-Hans	ar
+have a safe trip	一路顺风	en	zh-Hans
+have a safe trip	bon voyage	en	fr
+have a safe trip	gute Reise	en	de
+have a safe trip	buen viaje	en	es
+have a safe trip	счастливого пути	en	ru
+have a safe trip	رحلة سعيدة	en	ar
+欢迎光临	welcome	zh-Hans	en
+欢迎光临	bienvenue	zh-Hans	fr
+欢迎光临	willkommen	zh-Hans	de
+欢迎光临	bienvenido	zh-Hans	es
+欢迎光临	добро пожаловать	zh-Hans	ru
+欢迎光临	أهلا وسهلا	zh-Hans	ar
+welcome	欢迎光临	en	zh-Hans
+welcome	bienvenue	en	fr
+welcome	willkommen	en	de
+welcome	bienvenido	en	es
+welcome	добро пожаловать	en	ru
+welcome	أهلا وسهلا	en	ar
+请问	excuse me	zh-Hans	en
+请问	excusez-moi	zh-Hans	fr
+请问	entschuldigung	zh-Hans	de
+请问	disculpe	zh-Hans	es
+请问	извините	zh-Hans	ru
+请问	عفوا	zh-Hans	ar
+excuse me	请问	en	zh-Hans
+excuse me	excusez-moi	en	fr
+excuse me	entschuldigung	en	de
+excuse me	disculpe	en	es
+excuse me	извините	en	ru
+excuse me	عفوا	en	ar
+没关系	it doesn't matter	zh-Hans	en
+没关系	ce n'est pas grave	zh-Hans	fr
+没关系	kein Problem	zh-Hans	de
+没关系	no importa	zh-Hans	es
+没关系	ничего страшного	zh-Hans	ru
+没关系	لا بأس	zh-Hans	ar
+it doesn't matter	没关系	en	zh-Hans
+it doesn't matter	ce n'est pas grave	en	fr
+it doesn't matter	kein Problem	en	de
+it doesn't matter	no importa	en	es
+it doesn't matter	ничего страшного	en	ru
+it doesn't matter	لا بأس	en	ar

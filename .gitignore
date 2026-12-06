@@ -1,0 +1,22 @@
+# Build output
+**/bin/
+**/obj/
+publish/
+TestResults/
+*.pdb
+*.trx
+*.user
+*.suo
+.vs/
+.idea/
+
+# Local state and secrets
+settings.json
+tasks.json
+usage.json
+*.log
+*.zip
+
+# Internal development notes are not part of the public source tree
+docs/
+skills/

@@ -1,0 +1,7 @@
+MeSpEn_Glossaries — bilingual medical glossaries
+Source: https://zenodo.org/records/2205690
+Copyright (c) 2018 Secretaría de Estado para el Avance Digital (SEAD)
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+The Chinese-English glossary is used as a terminology pack and is
+attributed here. No endorsement by the original authors is implied.

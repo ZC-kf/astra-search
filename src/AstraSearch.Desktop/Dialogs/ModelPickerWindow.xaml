@@ -1,0 +1,82 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<Window x:Class="AstraSearch.Desktop.Dialogs.ModelPickerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="添加模型"
+        Width="520"
+        Height="560"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner"
+        ShowInTaskbar="False"
+        Background="{DynamicResource MainSurfaceBrush}"
+        Icon="pack://application:,,,/Assets/app.ico">
+    <Border BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1">
+        <Grid Margin="24,20,24,20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+
+            <Grid>
+                <StackPanel>
+                    <TextBlock Text="模型列表" Style="{StaticResource LabelText}" />
+                    <TextBlock x:Name="TitleText" Text="添加模型" Style="{StaticResource PageTitle}" FontSize="22" Margin="0,6,0,0" />
+                    <TextBlock x:Name="MessageText" Style="{StaticResource DimText}" TextWrapping="Wrap" Margin="0,6,0,0" />
+                </StackPanel>
+                <Button Style="{StaticResource IconButton}" Content="×" FontSize="18"
+                        HorizontalAlignment="Right" VerticalAlignment="Top" Click="Cancel_Click" />
+            </Grid>
+
+            <TextBlock x:Name="HintText" Grid.Row="1" Style="{StaticResource DimText}" TextWrapping="Wrap" Margin="0,16,0,8" />
+
+            <Border Grid.Row="2" Background="{DynamicResource InsetBrush}" BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="1">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <Grid Margin="12,10,12,4">
+                        <TextBlock Text="选择要保存到本机的模型，可多选。" Style="{StaticResource DimText}" />
+                        <CheckBox x:Name="SelectAllBox" Content="全选" HorizontalAlignment="Right" VerticalAlignment="Center" Checked="SelectAll_Changed" Unchecked="SelectAll_Changed" />
+                    </Grid>
+                    <ListBox x:Name="ModelList" Grid.Row="1" Style="{StaticResource AstraListBox}"
+                             SelectionMode="Single" Margin="8,0,8,8">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <CheckBox IsChecked="{Binding IsSelected, Mode=TwoWay}"
+                                          Checked="ModelCheck_Changed"
+                                          Unchecked="ModelCheck_Changed"
+                                          HorizontalAlignment="Stretch"
+                                          VerticalContentAlignment="Center"
+                                          FontFamily="{StaticResource MonoFont}"
+                                          FontSize="12"
+                                          Content="{Binding Model}" />
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </Grid>
+            </Border>
+
+            <Grid Grid.Row="3" Margin="0,18,0,0">
+                <TextBlock x:Name="SelectionText" Style="{StaticResource DimText}" VerticalAlignment="Center" />
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <Button Style="{StaticResource SecondaryButton}" Content="取消" Click="Cancel_Click" />
+                    <Button x:Name="AddButton" Style="{StaticResource PrimaryButton}" Content="添加选中" Margin="8,0,0,0" Click="Add_Click" IsEnabled="False" />
+                </StackPanel>
+            </Grid>
+        </Grid>
+    </Border>
+</Window>

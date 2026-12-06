@@ -1,0 +1,50 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<Window x:Class="AstraSearch.Desktop.Experience.CompareResultWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Astra Search · 对照"
+        Width="520"
+        Height="420"
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        AllowsTransparency="False"
+        Background="{DynamicResource InkSurfaceBrush}"
+        ShowInTaskbar="False"
+        Topmost="True"
+        ShowActivated="False"
+        WindowStartupLocation="Manual">
+    <Border Background="{DynamicResource InkSurfaceBrush}"
+            BorderBrush="{DynamicResource InkAccentBrush}"
+            BorderThickness="1"
+            Padding="10">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid Grid.Row="0" Margin="2,0,2,8" MouseLeftButtonDown="Header_MouseLeftButtonDown">
+                <TextBlock Text="对照 · 复制选区"
+                           Foreground="{DynamicResource InkMutedBrush}"
+                           FontSize="10"
+                           VerticalAlignment="Center" />
+                <Button Style="{StaticResource IconButton}" Content="×" FontSize="14" Width="24" Height="24" Padding="0" HorizontalAlignment="Right" VerticalAlignment="Center" Foreground="{DynamicResource InkMutedBrush}" Background="Transparent" BorderThickness="0" Click="Close_Click" ToolTip="关闭对照" />
+            </Grid>
+            <Border Grid.Row="1" Background="{DynamicResource InkSurfaceRaisedBrush}" ClipToBounds="True">
+                <Grid>
+                    <Image x:Name="PreviewImage" Stretch="Uniform" HorizontalAlignment="Left" VerticalAlignment="Top" />
+                    <Canvas x:Name="ResultLayer" />
+                </Grid>
+            </Border>
+        </Grid>
+    </Border>
+</Window>

@@ -1,0 +1,54 @@
+<!--
+  SPDX-License-Identifier: GPL-3.0-or-later
+  Copyright (C) 2026 凛枫 (Linfeng)
+  This file is part of Astra Search.
+  Astra Search is free software: you can redistribute it and/or modify it
+  under the terms of the GNU General Public License as published by the Free
+  Software Foundation, either version 3 of the License, or (at your option)
+  any later version.
+  Distribution of this program or derivative works must retain this copyright
+  and author attribution notice.
+-->
+<Window x:Class="AstraSearch.Desktop.Tray.TrayMenuWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="False"
+        Background="{DynamicResource SurfaceBrush}"
+        ShowInTaskbar="False"
+        Topmost="True"
+        ResizeMode="NoResize"
+        Width="236"
+        SizeToContent="Height"
+        WindowStartupLocation="Manual">
+    <Grid Margin="0">
+        <Border Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource StrongStrokeBrush}" BorderThickness="1" CornerRadius="0" Padding="8">
+            <StackPanel>
+                <Grid Margin="10,8,10,10">
+                    <TextBlock Text="ASTRA" Style="{StaticResource BrandTitle}" FontSize="13" />
+                    <TextBlock Text="TRAY" Style="{StaticResource LabelText}" HorizontalAlignment="Right" VerticalAlignment="Center" />
+                </Grid>
+                <Border BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,1,0,0" Padding="0,6,0,0">
+                    <StackPanel>
+                        <Button Style="{StaticResource RailButton}" Content="打开工作台" Click="Workspace_Click" />
+                        <Button Style="{StaticResource RailButton}" Content="开始框选" Click="Capture_Click" />
+                        <Button Style="{StaticResource RailButton}" Content="打开结果" Click="Result_Click" />
+                        <Button x:Name="MonitorItem" Style="{StaticResource RailButton}" Content="持续监看" Click="Monitor_Click" />
+                        <Border BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,1,0,0" Margin="0,6,0,2" Padding="0,8,0,0">
+                            <StackPanel>
+                                <TextBlock Text="结果呈现" Style="{StaticResource LabelText}" Margin="10,0,0,4" />
+                                <Button x:Name="OutputOverlayButton" Style="{StaticResource RailButton}" Content="叠加" Tag="overlay" Click="OutputMode_Click" />
+                                <Button x:Name="OutputCompareButton" Style="{StaticResource RailButton}" Content="对照" Tag="compare" Click="OutputMode_Click" />
+                                <Button x:Name="OutputPanelButton" Style="{StaticResource RailButton}" Content="小窗" Tag="panel" Click="OutputMode_Click" />
+                            </StackPanel>
+                        </Border>
+                        <Button Style="{StaticResource RailButton}" Content="应用设置" Click="Settings_Click" />
+                    </StackPanel>
+                </Border>
+                <Border BorderBrush="{DynamicResource StrokeBrush}" BorderThickness="0,1,0,0" Margin="0,6,0,0" Padding="0,6,0,0">
+                    <Button Style="{StaticResource RailButton}" Click="Exit_Click"><TextBlock Text="退出" Foreground="{DynamicResource DangerBrush}" /></Button>
+                </Border>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>

@@ -1,0 +1,301 @@
+computer network	计算机网络
+local area network	局域网
+wide area network	广域网
+metropolitan area network	城域网
+personal area network	个人区域网
+virtual local area network	虚拟局域网
+software-defined wide area network	软件定义广域网
+internet service provider	互联网服务提供商
+internet exchange point	互联网交换中心
+backbone network	骨干网
+access network	接入网
+core network	核心网
+edge network	边缘网络
+network topology	网络拓扑
+star topology	星型拓扑
+ring topology	环型拓扑
+mesh topology	网状拓扑
+bus topology	总线拓扑
+point-to-point link	点对点链路
+broadcast domain	广播域
+collision domain	冲突域
+subnet	子网
+subnet mask	子网掩码
+classless inter-domain routing	无类别域间路由
+network address translation	网络地址转换
+port forwarding	端口转发
+dynamic addressing	动态寻址
+static addressing	静态寻址
+internet protocol address	IP 地址
+IPv4	IPv4
+IPv6	IPv6
+loopback address	环回地址
+default gateway	默认网关
+routing table	路由表
+routing protocol	路由协议
+open shortest path first	开放最短路径优先
+border gateway protocol	边界网关协议
+interior gateway protocol	内部网关协议
+exterior gateway protocol	外部网关协议
+autonomous system	自治系统
+hop count	跳数
+latency	延迟
+jitter	抖动
+packet loss	丢包
+bandwidth	带宽
+throughput	吞吐量
+goodput	有效吞吐量
+quality of service	服务质量
+traffic shaping	流量整形
+traffic policing	流量监管
+congestion control	拥塞控制
+flow control	流量控制
+error detection	错误检测
+error correction	错误纠正
+checksum	校验和
+cyclic redundancy check	循环冗余校验
+frame	帧
+packet	数据包
+datagram	数据报
+segment	报文段
+header	首部
+payload	有效载荷
+maximum transmission unit	最大传输单元
+fragmentation	分片
+reassembly	重组
+encapsulation	封装
+decapsulation	解封装
+protocol stack	协议栈
+application layer	应用层
+transport layer	传输层
+network layer	网络层
+data link layer	数据链路层
+physical layer	物理层
+transmission control protocol	传输控制协议
+user datagram protocol	用户数据报协议
+internet control message protocol	互联网控制消息协议
+address resolution protocol	地址解析协议
+neighbor discovery protocol	邻居发现协议
+dynamic host configuration protocol	动态主机配置协议
+domain name system	域名系统
+domain name	域名
+top-level domain	顶级域名
+name server	名称服务器
+recursive resolver	递归解析器
+authoritative server	权威服务器
+DNS cache	DNS 缓存
+DNS spoofing	DNS 欺骗
+DNSSEC	DNSSEC
+hypertext transfer protocol	超文本传输协议
+hypertext transfer protocol secure	安全超文本传输协议
+HTTP request	HTTP 请求
+HTTP response	HTTP 响应
+status code	状态码
+request header	请求头
+response header	响应头
+cookie	Cookie
+session	会话
+representational state transfer	表述性状态转移
+remote procedure call	远程过程调用
+graph query language	图查询语言
+web socket	WebSocket
+server-sent events	服务器发送事件
+long polling	长轮询
+reverse proxy	反向代理
+forward proxy	正向代理
+load balancer	负载均衡器
+health check	健康检查
+sticky session	会话保持
+connection pool	连接池
+keep-alive	长连接
+timeout	超时
+retry	重试
+backoff	退避
+circuit breaker	熔断器
+rate limit	速率限制
+throttling	限流
+caching	缓存
+cache hit	缓存命中
+cache miss	缓存未命中
+content delivery network	内容分发网络
+edge node	边缘节点
+origin server	源服务器
+domain fronting	域前置
+virtual private network	虚拟专用网络
+IPsec	IPsec
+secure sockets layer	安全套接层
+transport layer security	传输层安全
+certificate authority	证书颁发机构
+digital certificate	数字证书
+public key	公钥
+private key	私钥
+key exchange	密钥交换
+cipher suite	密码套件
+perfect forward secrecy	完美前向保密
+firewall	防火墙
+packet filter	包过滤
+stateful inspection	状态检测
+intrusion detection system	入侵检测系统
+intrusion prevention system	入侵防御系统
+web application firewall	Web 应用防火墙
+demilitarized zone	隔离区
+access control list	访问控制列表
+network access control	网络访问控制
+zero trust	零信任
+secure access service edge	安全访问服务边缘
+software-defined perimeter	软件定义边界
+network segmentation	网络分段
+virtual private cloud	虚拟私有云
+peering	对等连接
+transit gateway	中转网关
+route table	路由表
+security group	安全组
+network interface	网络接口
+network adapter	网络适配器
+network switch	网络交换机
+network router	网络路由器
+wireless access point	无线接入点
+wireless controller	无线控制器
+base station	基站
+cellular network	蜂窝网络
+long-term evolution	长期演进
+5G network	5G 网络
+wireless local area network	无线局域网
+Wi-Fi	Wi-Fi
+service set identifier	服务集标识符
+channel	信道
+frequency band	频段
+interference	干扰
+signal-to-noise ratio	信噪比
+roaming	漫游
+handover	切换
+mesh network	网状网络
+ad hoc network	自组网
+network discovery	网络发现
+port scan	端口扫描
+packet sniffing	数据包嗅探
+man-in-the-middle attack	中间人攻击
+denial-of-service attack	拒绝服务攻击
+distributed denial-of-service attack	分布式拒绝服务攻击
+brute force attack	暴力破解
+credential stuffing	撞库
+session hijacking	会话劫持
+ARP spoofing	ARP 欺骗
+IP spoofing	IP 欺骗
+BGP hijacking	BGP 劫持
+DNS cache poisoning	DNS 缓存投毒
+phishing	网络钓鱼
+spear phishing	鱼叉式网络钓鱼
+malware	恶意软件
+botnet	僵尸网络
+command and control server	命令与控制服务器
+backdoor	后门
+rootkit	Rootkit
+keylogger	键盘记录器
+network forensics	网络取证
+traffic analysis	流量分析
+packet capture	数据包捕获
+flow record	流记录
+netflow	NetFlow
+syslog	Syslog
+simple network management protocol	简单网络管理协议
+network operations center	网络运营中心
+bandwidth monitoring	带宽监控
+latency monitoring	延迟监控
+availability monitoring	可用性监控
+service level agreement	服务等级协议
+network documentation	网络文档
+change management	变更管理
+configuration backup	配置备份
+disaster recovery plan	灾难恢复计划
+network security policy	网络安全策略
+acceptable use policy	可接受使用政策
+incident response plan	事件响应计划
+vulnerability assessment	漏洞评估
+penetration test	渗透测试
+red team	红队
+blue team	蓝队
+purple team	紫队
+threat intelligence	威胁情报
+indicator of compromise	入侵指标
+DNS resolver	DNS 解析器
+DHCP server	DHCP 服务器
+router	路由器
+switch	交换机
+hub	集线器
+modem	调制解调器
+access point	接入点
+VPN	虚拟专用网络
+VLAN	虚拟局域网
+NAT	网络地址转换
+proxy server	代理服务器
+TCP handshake	TCP 握手
+IP address	IP 地址
+MAC address	MAC 地址
+port	端口
+socket	套接字
+DNS	域名系统
+HTTP	超文本传输协议
+HTTPS	安全超文本传输协议
+TLS	传输层安全
+SSL	安全套接层
+SSH	安全外壳
+FTP	文件传输协议
+SMTP	简单邮件传输协议
+IMAP	互联网消息访问协议
+POP3	邮局协议第三版
+WebSocket	全双工通信协议
+REST	表述性状态转移
+GraphQL	图查询语言
+API gateway	API 网关
+CDN	内容分发网络
+load balancing	负载均衡
+failover	故障转移
+redundancy	冗余
+uptime	正常运行时间
+downtime	停机时间
+SLA	服务级别协议
+QoS	服务质量
+network congestion	网络拥塞
+rate limiting	限流
+DDoS	分布式拒绝服务攻击
+DoS	拒绝服务攻击
+ransomware	勒索软件
+trojan	木马
+worm	蠕虫
+virus	病毒
+spyware	间谍软件
+adware	广告软件
+zero-day	零日漏洞
+vulnerability	漏洞
+exploit	漏洞利用
+security audit	安全审计
+access control	访问控制
+least privilege	最小权限
+two-factor authentication	双因素认证
+multi-factor authentication	多因素认证
+digital signature	数字签名
+certificate	证书
+hash function	哈希函数
+salt	盐值
+brute force	暴力破解
+dictionary attack	字典攻击
+SQL injection	SQL 注入
+cross-site scripting	跨站脚本
+cross-site request forgery	跨站请求伪造
+man-in-the-middle	中间人攻击
+replay attack	重放攻击
+sandbox	沙箱
+honeypot	蜜罐
+incident response	事件响应
+forensic analysis	取证分析
+least privilege access	最小权限访问
+security baseline	安全基线
+patch management	补丁管理
+attack surface	攻击面
+lateral movement	横向移动
+privilege escalation	权限提升
+command and control	命令与控制
+data exfiltration	数据外泄
+endpoint detection and response	端点检测与响应
+security information and event management	安全信息与事件管理
