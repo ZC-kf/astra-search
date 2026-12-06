@@ -18,5 +18,5 @@ usage.json
 *.zip
 
 # Internal development notes are not part of the public source tree
-docs/
-skills/
+/docs/
+/skills/
