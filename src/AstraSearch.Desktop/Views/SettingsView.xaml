@@ -1089,7 +1089,7 @@
                                             <StackPanel>
                                                 <TextBlock Text="ABOUT / 软件信息" Style="{StaticResource LabelText}" />
                                                 <TextBlock Text="Astra Search" Style="{StaticResource PageTitle}" FontSize="28" Margin="0,4,0,0" />
-                                                <TextBlock Text="Windows 选区阅读助手：框选、识别、翻译、解答与持续监看。" Style="{StaticResource MutedText}" Margin="0,6,0,0" TextWrapping="Wrap" />
+                                                <TextBlock Text="桌面屏幕 AI 助手：框选任意屏幕内容，完成识别、翻译、解答、监看与截图录屏。" Style="{StaticResource MutedText}" Margin="0,6,0,0" TextWrapping="Wrap" />
                                             </StackPanel>
                                             <Border Grid.Column="1" Background="{DynamicResource OkChipBrush}" BorderBrush="{DynamicResource OkChipBorderBrush}" BorderThickness="1" Padding="12,7" VerticalAlignment="Top">
                                                 <TextBlock x:Name="AboutVersionText" Text="版本 1.0.0" Style="{StaticResource MonoText}" Foreground="{DynamicResource OkBrush}" />

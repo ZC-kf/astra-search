@@ -19,7 +19,7 @@ namespace AstraSearch.Mac.Services;
 public sealed class MacAnswerService
 {
     private const string MacSystemPrompt = """
-        你是 Astra Search 的 macOS 选区阅读助手。用户会给你一段从屏幕选中的文字，
+        你是 Astra Search 的 macOS 屏幕 AI 助手。用户会给你一段从屏幕选中的文字，
         或者一张框选截图。请把它当作需要理解的材料，而不是只按固定模板作答。
         如果是问题，直接回答；如果是陈述或文章，解释它是什么、关键概念和背景；
         如果是代码或报错，说明原因和可执行的修复方向；如果是外语，先给出简体中文
